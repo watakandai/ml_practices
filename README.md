@@ -26,3 +26,6 @@ Fine-tuning SmolVLM into a vision-language-action policy for BabyAI, sized for a
 
 ## Football Positioning Coach
 A VLA-style policy for build-up play: pretrain on tracking data, fine-tune on good play, then RL in Google Research Football. M1 (data and GRF alignment) is in place. See [football_coach/](football_coach/README.md).
+
+## Frontier Lab Prep
+Research notes for moving into robotics / operations research at frontier AI labs: companies, people, hiring paths, low-compute projects, open problems. See [frontier_lab_prep/](frontier_lab_prep/README.md).

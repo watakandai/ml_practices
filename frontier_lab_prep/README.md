@@ -1,0 +1,25 @@
+# Frontier Lab Prep: Robotics × Operations Research
+
+## The issue (the one question this folder answers)
+
+**Which single low-compute project (RTX 2080-class GPU, maybe a ~$130 arm) would make a frontier lab's robotics or operations research (OR) team want to interview me?**
+
+Google experience is the baseline; it does not differentiate. The differentiator has to be public work that solves a problem these teams say they have.
+
+## Storyline (sub-questions → files)
+
+| # | Sub-question | File | Answer so far (one line) |
+|---|---|---|---|
+| 1 | Who counts as "frontier" for robotics/OR? | [01_companies.md](01_companies.md) | ~25 orgs in 4 tiers; robotics foundation-model startups and big-lab robotics teams are the realistic targets |
+| 2 | Who works there, and what does their path look like? | [02_people.md](02_people.md), [people.csv](people.csv) | 47 publicly visible researchers, 12 attributes each |
+| 3 | Why did they get hired? | [03_hiring_criteria.md](03_hiring_criteria.md) | Five entry paths; the open one for an industry engineer is "public artifact that the team already uses or cites" |
+| 4 | Which projects cleared the bar without big compute? | [04_low_compute_projects.md](04_low_compute_projects.md) | Hardware/data tricks, evaluation, sim + small models, and LLM-as-API search, not pretraining |
+| 5 | What do they say is unsolved? | [05_open_problems.md](05_open_problems.md) | Evaluation, data, contact, memory/continual learning, speed; in OR: scale and verification of LLM formulations |
+| 6 | So what should I work on? | [06_research_question_candidates.md](06_research_question_candidates.md) | Draft candidates only: to be chosen after reading 1-5 |
+
+## Scope and method (read before trusting anything)
+
+- **frontierlist.com did not resolve** (DNS failure, and no search engine knows the site). The company list instead merges TrueUp's "AI Frontier" category, Radical Ventures' "neolab" list, robotics funding trackers, and big-lab robotics/OR teams. If you have a working URL for frontierlist, re-run step 1 against it.
+- **"Every person from LinkedIn" was not done, on purpose.** LinkedIn blocks automated collection (and its terms forbid it), and this session could not fetch most sites. More importantly, a list of every employee does not answer the issue: recruiters, ops and hardware technicians carry no signal about research hiring. Instead the list covers **publicly visible researchers and engineers** (paper authors, founders, bloggers, people with public code), using only professional, public information.
+- **Confidence tags** on every fact: `[V]` confirmed by a search during this session (2026-12); `[K]` from background knowledge up to mid-2026, likely right but **verify before quoting in an interview**; `[?]` uncertain, I recall it but could be wrong or outdated.
+- How to extend: add rows to `people.csv` with the same columns; fill `open_problems_stated` by reading their X/Twitter and blogs yourself (most of those hosts were unreachable from here).
