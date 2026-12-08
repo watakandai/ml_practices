@@ -6,6 +6,7 @@
 |---|---|---|---|
 | (a) Cheap data hardware | UMI, ~$200 hand-held gripper + iPhone tracking (Cheng Chi → Sunday) [V price] | No robot needed to collect demos | Unlocked in-the-wild data, the field's #1 bottleneck |
 | (a) | ALOHA + ACT action chunking (Tony Zhao → Sunday) [K] | ACT trains in hours on one GPU; ALOHA ~$20k vs $100k+ arms [V price] | Fine bimanual skills from 50 demos |
+| (c) | SmolVLA (Hugging Face, 450M params) [V via Layernorm] | Runs on consumer hardware; matches OpenVLA on LIBERO/MetaWorld | Lowered the floor for VLA research |
 | (a) | SO-100/101 + LeRobot (Remi Cadene, Hugging Face) [V ~$110-130] | Consumer arm, consumer GPU | Became the default entry stack |
 | (b) Yardstick | BEHAVIOR benchmark (Chengshu Li → OpenAI) [V] | Simulation + task definitions | Field measures itself with it |
 | (b) | RoboArena: distributed real-world evaluation of generalist policies [V] | Crowd of existing robots, pairwise comparisons | Evaluation is "one of the hardest unsolved problems" (NVIDIA) [V] |
@@ -18,6 +19,7 @@
 | (d) | Voyager (Jim Fan → NVIDIA GEAR) [K] | GPT-4 API + Minecraft | Lifelong skill library |
 | (d) | FunSearch bin-packing heuristics / AlphaEvolve [K]/[V] | Evaluator on CPU; compute is LLM calls | OR heuristics beating hand-designed ones; now in Google production |
 | (d) | OptiMUS (Udell) [V] | LLM pipeline + solver, no fine-tuning | Natural language → verified optimization model |
+| (b) Probe | Kinematics probe of frontier models (Aiden Swann, 2026-11): asks 50 models for forward kinematics under altered DH parameters; shows Panda memorisation [V via CoRL synthesis] | API calls + a public dataset; zero training | Discussed at CoRL 2026 days after posting; a probe that questions a frontier claim travels fast |
 | Method trick | FAST action tokenizer (Pertsch, PI) [K] | DCT compression of actions, an idea not a compute budget | Large training speedup for VLAs |
 | Method trick | modded-nanogpt / Muon (Keller Jordan) [V] | Fixed small benchmark (124M model); ideas tested on small runs; public leaderboard | Muon adopted widely; author hired [?] |
 
