@@ -33,6 +33,15 @@ Columns `homepage`, `github`, `cv`, `scholar`, `linkedin`, `x`, `projects`. Sour
 
 Career moves found this way (people.csv `org_now` updated, with source): Ted Xiao left GDM for Prometheus (2025-11); Danijar Hafner left GDM for a stealth startup (2026-09); Jianlan Luo is AgiBot Chief Scientist; Remi Cadene is CEO of UMA; Keller Jordan is on pretraining at OpenAI. Two rows are flagged **CONFLICT**: Theophile Gervet (homepage says Mistral, frontierlist says Genesis) and Joel Jang (homepage says NVIDIA GEAR, frontierlist says Dream Labs).
 
+### LinkedIn headlines (search-engine snippets, 2026-12-09)
+
+LinkedIn is not opened or scraped. A web search restricted to linkedin.com returns each profile's title line ("Name - Current employer") in the result list; that line goes into `linkedin_headline`, with the profile or post URL in `linkedin_headline_source` and the date in `linkedin_checked_on`. Raw findings: [tools/linkedin_snippets.tsv](tools/linkedin_snippets.tsv); merge with `python tools/apply_linkedin_snippets.py`.
+
+- Found for 60 of 79 people; 62 now have a LinkedIn URL. Not found for 19 (mostly common names, or the search tool declined the name).
+- Headlines lag: some still show an old employer (Brian Ichter "Google", Russ Tedrake "MIT CSAIL", Azalia Mirhoseini "Rice University") while their own posts show the new company. Those rows quote both.
+- Moves found this way: Caitlin Kalinowski now lists Anthropic (posted that she resigned from OpenAI); Danijar Hafner is Founder & CEO of Embo, a robotics startup; Alhussein Fawzi and Bernardino Romera-Paredes left Google DeepMind to co-found Hiverge; Eric Jang stepped back from 1X.
+- Both earlier CONFLICT rows are resolved by LinkedIn: Theophile Gervet is co-founder and president of Genesis AI; Joel Jang co-founded Dream Labs after leaving NVIDIA GEAR.
+
 Not used: OpenReview (needs login), DBLP (bot check), the GitHub user API (not allowed here), and LinkedIn scraping (against its terms). 12 curated rows still say "not yet cited".
 
 Rebuild: `python tools/build_pool.py` and then `python -I tools/enrich_pool.py` (API responses are cached in `tools/cache/`, which git ignores).
