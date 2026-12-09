@@ -16,6 +16,7 @@ Google experience is the baseline; it does not differentiate. The differentiator
 | 4 | Which projects cleared the bar without big compute? | [04_low_compute_projects.md](04_low_compute_projects.md) | Hardware/data tricks, evaluation, sim + small models, and LLM-as-API search, not pretraining |
 | 5 | What do they say is unsolved? | [05_open_problems.md](05_open_problems.md) | Late-2026 shift: general models beat robot models in sim, so bet beneath or around them. Evaluation, data, contact, memory/continual learning, speed; in OR: scale and verification of LLM formulations |
 | 7 | How big are they, and what are they hiring for? | [07_headcount_and_hiring.md](07_headcount_and_hiring.md) | 100-800 people each; research <20% of openings; evaluation and data-quality roles now exist at PI, Sunday, Dyna |
+| 8 | What did the wider pool (~540 people) do before being hired? | [08_pool_projects.md](08_pool_projects.md) | Half joined with no led paper; early-career entries were often one dataset, benchmark or clean tool; 6 new options H-M |
 | 6 | So what should I work on? | [06_research_question_candidates.md](06_research_question_candidates.md) | Draft candidates only: to be chosen after reading 1-5 |
 
 ## Scope and method (read before trusting anything)
