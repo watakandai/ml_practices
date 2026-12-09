@@ -67,3 +67,46 @@ for f, d in [('talent_people', people), ('talent_nodes', nodes), ('talent_edges'
     json.dump({'rows': d, 'meta': meta}, open(os.path.join(O, f + '.json'), 'w'), ensure_ascii=False)
 print(len(people), len(nodes), len(edges), len(flows)); print(flows[:12]); print(top_inst); print(pool_sum[:9])
 print(collections.Counter(p['org_now'] for p in people).most_common(12))
+
+# ---- Pool co-authorship network: people linked to the papers that put them in the pool ----
+import xml.etree.ElementTree as ET
+from importlib.util import spec_from_file_location, module_from_spec
+_s = spec_from_file_location('bp', os.path.join(H, 'tools', 'build_pool.py')); bp = module_from_spec(_s); _s.loader.exec_module(bp)
+A = '{http://www.w3.org/2005/Atom}'; TITLE = {}
+for e in ET.parse(os.path.join(H, 'tools', 'cache', 'arxiv.xml')).getroot().iter(A + 'entry'):
+    m = re.search(r'(\d{4}\.\d{4,5})', e.find(A + 'id').text); TITLE[m.group(1)] = ' '.join(e.find(A + 'title').text.split())
+AID = lambda u: (re.search(r'(\d{4}\.\d{4,5})', u) or [None, None])[1]
+papers = collections.defaultdict(lambda: {'authors': [], 'title': '', 'company': ''})
+person_papers_all = {}
+for r in pool:
+    ids = [AID(u) for u in re.split(r'[;\s]+', r['evidence_url'] + ' ' + r['other_evidence_urls']) if AID(u)]
+    ids = list(dict.fromkeys(ids)); person_papers_all.setdefault(r['name'], []).extend(ids)
+    for i in ids:
+        p = papers[i]; p['authors'].append(r['name'])
+        if i in bp.PAPERS: p['company'] = COMP(bp.PAPERS[i][0]); p['title'] = TITLE.get(i, '')
+        else:
+            p['company'] = p['company'] or COMP(r['company'])
+            if not p['title'] and AID(r['evidence_url']) == i: p['title'] = r['evidence_title']
+keep = {i for i, p in papers.items() if len(p['authors']) >= 2}
+curated = {p['name'] for p in people}
+pn, pe = [], []
+by_name = collections.defaultdict(list)
+for r in pool: by_name[r['name']].append(r)
+for name, rs in by_name.items():  # one node per person, even when the pool lists them under two companies
+    pp = list(dict.fromkeys(i for r in rs for i in person_papers_all[name] if i in keep))
+    own = list(dict.fromkeys(COMP(r['company']) for r in sorted(rs, key=lambda r: -int(r['n_records'] or 1))))
+    comps = sorted({papers[i]['company'] for i in pp} | set(own))
+    pn.append({'id': name, 'type': 'person', 'company': own[0], 'curated': 'yes' if name in curated else 'no',
+               'still_there': rs[0]['still_there_signal'].split(':')[0], 'companies_on_papers': '; '.join(comps), 'bridge': 'yes' if len(comps) > 1 else 'no'})
+    if not pp: pe += [{'source': name, 'target': 'org:' + c, 'kind': 'self-reported affiliation'} for c in own]
+    pe += [{'source': name, 'target': 'paper:' + i, 'kind': 'co-author'} for i in pp]
+for i in sorted(keep):
+    p = papers[i]; pn.append({'id': 'paper:' + i, 'type': 'paper', 'company': p['company'], 'curated': '', 'still_there': '',
+                              'companies_on_papers': p['title'][:140], 'bridge': f"{len(p['authors'])} pool authors"})
+for c in sorted({e['target'][4:] for e in pe if e['target'].startswith('org:')}):
+    pn.append({'id': 'org:' + c, 'type': 'org', 'company': c, 'curated': '', 'still_there': '', 'companies_on_papers': '', 'bridge': ''})
+for f, d in [('pool_nodes', pn), ('pool_edges', pe)]:
+    meta = [{'label': 'build_talent_graph.py', 'value': open(os.path.abspath(__file__)).read(), 'type': 'code', 'lang': 'python'}, {'label': 'Input', 'value': 'people_pool.csv, tools/cache/arxiv.xml'}]
+    json.dump({'rows': d, 'meta': meta}, open(os.path.join(O, f + '.json'), 'w'), ensure_ascii=False)
+br = [n for n in pn if n.get('bridge') == 'yes']
+print('pool net', len(pn), len(pe), 'papers', len(keep), 'bridges', len(br)); print([(n['id'], n['companies_on_papers']) for n in br][:15])

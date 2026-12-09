@@ -62,6 +62,13 @@
     <div class="chart dash-skeleton" data-draw="network" data-source="nodes edges" style="min-height:360px"></div>
   </section>
 
+  <section class="card" id="pool-network-card">
+    <h2>Labs are islands: few paper authors show up at two companies, and those few mark the moves</h2>
+    <p class="sub">All <b data-draw="pn-authors" data-source="poolnet_stats" data-field="value" data-where="metric=authors">—</b> people from the paper pool, joined to the <b data-draw="pn-papers" data-source="poolnet_stats" data-field="value" data-where="metric=papers">—</b> papers that at least two of them wrote (grey squares). People found only through a self-reported affiliation hang off their company (grey circles). <b data-draw="pn-bridges" data-source="poolnet_stats" data-field="value" data-where="metric=bridges">—</b> people, outlined in black, appear on papers of two companies. Curated people have a ring. Point at anything to see names; drag and zoom to explore.</p>
+    <div class="legend" data-draw="pool-legend" data-source="pool_nodes"></div>
+    <div class="chart dash-skeleton" data-draw="pool-network" data-source="pool_nodes pool_edges" style="min-height:420px"></div>
+  </section>
+
   <div class="grid2">
     <section class="card" id="advisors-card">
       <h2>Levine and Finn trained the most people on this list</h2>
@@ -70,7 +77,7 @@
     </section>
     <section class="card" id="pool-card">
       <h2>Most of the paper-record pool is likely still at the company</h2>
-      <p class="sub">601 people found on lab papers. "Likely" = latest OpenAlex institution matches, or they listed the company on a 2026 paper. "Check" = OpenAlex shows another latest institution.</p>
+      <p class="sub">601 pool records (595 people; a few are listed under two companies) found on lab papers. "Likely" = latest OpenAlex institution matches, or they listed the company on a 2026 paper. "Check" = OpenAlex shows another latest institution.</p>
       <div class="legend" id="pool-legend">
         <span><i data-swatch="ok"></i>Likely still there</span>
         <span><i data-swatch="warn"></i>Check</span>
@@ -98,7 +105,7 @@
   </section>
 
   <details id="notes"><summary>How this was built</summary>
-    <p>Curated people: people.csv (79), with prior employers, PhD school and advisor from homepages, frontierlist and news, and LinkedIn headlines read from search-engine results. Organization names are merged (Google Brain, Google DeepMind, Google X and Google robotics count as one). Pool: people_pool.csv (601 authors of 20 flagship lab papers, plus OpenAlex self-reported affiliations). A prior employer means the person worked there at some point, not that they moved directly.</p>
+    <p>Curated people: people.csv (79), with prior employers, PhD school and advisor from homepages, frontierlist and news, and LinkedIn headlines read from search-engine results. Organization names are merged (Google Brain, Google DeepMind, Google X and Google robotics count as one). Pool: people_pool.csv (601 authors of 20 flagship lab papers, plus OpenAlex self-reported affiliations). A prior employer means the person worked there at some point, not that they moved directly. In the pool network, a paper counts only if at least two pool people wrote it; a bridge person is one whose papers (or own pool record) span two companies, which usually means a move or a collaboration.</p>
   </details>
 </div>
 
@@ -349,5 +356,84 @@ dash.draw('people-rows', (tb) => {
     const tr = tb.insertRow(); tr.setAttribute('data-key', encodeURIComponent(r.name));
     cols.forEach((c, i) => { const td = tr.insertCell(); td.textContent = r[c] || ''; if (!i) td.className = 'name'; });
   });
+});
+</script>
+
+<script>
+dash.calc('poolnet_stats', {
+  inputs: ['pool_nodes'],
+  title: 'Pool network counts',
+  description: 'Authors in the paper pool, papers with two or more of them, and authors whose papers span two companies.',
+  fn: (nodes) => [
+    {metric: 'authors', value: nodes.filter((n) => n.type === 'person').length},
+    {metric: 'papers', value: nodes.filter((n) => n.type === 'paper').length},
+    {metric: 'bridges', value: nodes.filter((n) => n.bridge === 'yes').length},
+  ],
+});
+['authors', 'papers', 'bridges'].forEach((k) => dash.draw('pn-' + k, (el) => {
+  const d = dash.data('poolnet_stats'); const row = d.status === 'ok' && d.data.find((r) => r.metric === k);
+  el.textContent = row ? d3.format(',')(row.value) : '—';
+}));
+window.TG.poolColor = (nodes) => {
+  const order = d3.rollups(nodes.filter((n) => n.type === 'person'), (v) => v.length, (n) => n.company).sort((a, b) => b[1] - a[1]).map((d) => d[0]);
+  return (c) => { const i = order.indexOf(c); return i >= 0 && i < Math.min(8, dash.colors.length) ? dash.colors[i] : 'var(--cds-chart-muted)'; };
+};
+dash.draw('pool-legend', (el) => {
+  const d = dash.data('pool_nodes'); el.replaceChildren(); if (d.status !== 'ok') return;
+  const persons = d.data.filter((n) => n.type === 'person'); const col = TG.poolColor(d.data);
+  const order = d3.rollups(persons, (v) => v.length, (n) => n.company).sort((a, b) => b[1] - a[1]);
+  order.slice(0, Math.min(8, dash.colors.length)).forEach(([c, v]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = col(c); s.append(i, `${c} (${v})`); el.appendChild(s); });
+  const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = 'var(--cds-chart-muted)'; s.append(i, 'Other companies'); el.appendChild(s);
+});
+dash.draw('pool-network', {
+  mount: () => ({}),
+  update: (el, made) => {
+    const n = dash.data('pool_nodes'), e = dash.data('pool_edges');
+    if (!TG.status(el, n.status !== 'ok' ? n : e, 'the pool network')) return;
+    el.replaceChildren(); const t = TG.tip(el); const col = TG.poolColor(n.data);
+    const nodes = n.data.map((d) => ({...d})), links = e.data.map((l) => ({...l}));
+    const deg = new Map(); links.forEach((l) => { deg.set(l.source, (deg.get(l.source) || 0) + 1); deg.set(l.target, (deg.get(l.target) || 0) + 1); });
+    const r = (d) => d.type === 'person' ? (d.bridge === 'yes' ? 4.5 : 3) : 3 + Math.sqrt(deg.get(d.id) || 1) * 1.3;
+    const W = Math.max(320, el.clientWidth), pad = 20;
+    const sim = d3.forceSimulation(nodes)
+      .force('link', d3.forceLink(links).id((d) => d.id).distance(18).strength(0.9))
+      .force('charge', d3.forceManyBody().strength((d) => d.type === 'person' ? -14 : -60).distanceMax(260))
+      .force('collide', d3.forceCollide((d) => r(d) + 1)).force('x', d3.forceX(0).strength(0.04)).force('y', d3.forceY(0).strength(0.05)).stop();
+    for (let i = 0; i < 300; i++) sim.tick();
+    const xs = d3.extent(nodes, (d) => d.x), ys = d3.extent(nodes, (d) => d.y);
+    const H = Math.round(Math.max(420, Math.min(760, (W - 2 * pad) * (ys[1] - ys[0]) / (xs[1] - xs[0] || 1) + 2 * pad)));
+    const k = Math.min((W - 2 * pad) / (xs[1] - xs[0] || 1), (H - 2 * pad) / (ys[1] - ys[0] || 1));
+    const X = (d) => pad + (d.x - xs[0]) * k + ((W - 2 * pad) - (xs[1] - xs[0]) * k) / 2, Y = (d) => pad + (d.y - ys[0]) * k + ((H - 2 * pad) - (ys[1] - ys[0]) * k) / 2;
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img')
+      .attr('aria-label', 'Co-authorship network of the paper pool: people joined to shared papers, colored by company');
+    const g = svg.append('g');
+    const ln = g.append('g').selectAll('line').data(links).join('line').attr('x1', (l) => X(l.source)).attr('y1', (l) => Y(l.source)).attr('x2', (l) => X(l.target)).attr('y2', (l) => Y(l.target))
+      .style('stroke', 'var(--cds-chart-muted)').attr('stroke-opacity', 0.35).attr('stroke-width', 0.6);
+    const hubs = nodes.filter((d) => d.type !== 'person');
+    const hub = g.append('g').selectAll('rect').data(hubs).join('rect')
+      .attr('x', (d) => X(d) - r(d)).attr('y', (d) => Y(d) - r(d)).attr('width', (d) => 2 * r(d)).attr('height', (d) => 2 * r(d)).attr('rx', (d) => d.type === 'org' ? r(d) : 1.5)
+      .style('fill', 'var(--color-fg-muted)').attr('fill-opacity', 0.55);
+    const ppl = nodes.filter((d) => d.type === 'person');
+    const dot = g.append('g').selectAll('circle').data(ppl).join('circle').attr('cx', X).attr('cy', Y).attr('r', r).style('fill', (d) => col(d.company))
+      .style('stroke', (d) => d.bridge === 'yes' ? 'var(--color-fg)' : d.curated === 'yes' ? 'var(--color-fg-muted)' : 'none')
+      .attr('stroke-width', (d) => d.bridge === 'yes' ? 1.8 : 1.2);
+    const lbl = g.append('g').selectAll('text').data(nodes.filter((d) => d.bridge === 'yes' || (d.type === 'org' && (deg.get(d.id) || 0) >= 10)))
+      .join('text').attr('x', X).attr('y', (d) => Y(d) - r(d) - 2).attr('text-anchor', 'middle').style('fill', 'var(--color-fg)')
+      .text((d) => d.type === 'org' ? d.id.slice(4) : d.id);
+    const nb = new Map(nodes.map((d) => [d.id, new Set([d.id])]));
+    links.forEach((l) => { nb.get(l.source.id).add(l.target.id); nb.get(l.target.id).add(l.source.id); });
+    const focus = (ev, d) => {
+      const s = nb.get(d.id);
+      dot.attr('opacity', (o) => s.has(o.id) ? 1 : 0.12); hub.attr('opacity', (o) => s.has(o.id) ? 1 : 0.12); lbl.attr('opacity', (o) => s.has(o.id) ? 1 : 0.15);
+      ln.attr('stroke-opacity', (l) => l.source.id === d.id || l.target.id === d.id ? 0.9 : 0.05);
+      const names = [...s].filter((x) => x !== d.id).map((x) => x.startsWith('paper:') ? 'arXiv ' + x.slice(6) : x.startsWith('org:') ? x.slice(4) : x);
+      const head = d.type === 'paper' ? `arXiv ${d.id.slice(6)} · ${d.company} · ${d.bridge}` : d.type === 'org' ? `${d.id.slice(4)} · ${names.length} self-reported` : `${d.id} · ${d.company}${d.curated === 'yes' ? ' · curated' : ''}`;
+      const body = d.type === 'paper' ? d.companies_on_papers : d.type === 'person' ? `On papers of: ${d.companies_on_papers}. Still there: ${d.still_there}. Linked to: ${names.slice(0, 6).join('; ')}` : names.slice(0, 12).join(', ') + (names.length > 12 ? ` … +${names.length - 12}` : '');
+      TG.showTip(el, t, ev, head, body);
+    };
+    const reset = () => { dot.attr('opacity', 1); hub.attr('opacity', 1); lbl.attr('opacity', 1); ln.attr('stroke-opacity', 0.35); t.hidden = true; };
+    dot.on('pointermove', focus).on('pointerleave', reset); hub.on('pointermove', focus).on('pointerleave', reset);
+    svg.call(d3.zoom().scaleExtent([0.5, 8]).on('zoom', (ev) => g.attr('transform', ev.transform)));
+  },
 });
 </script>
