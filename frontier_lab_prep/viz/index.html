@@ -1,0 +1,353 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.tg{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
+.tg h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.tg h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.tg .lede{font-size:var(--cds-font-size-body);margin:var(--cds-gap-sm) 0 0;max-width:60em}
+.tg .lede b{font-variant-numeric:tabular-nums}
+.tg .sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-sm);max-width:60em}
+.tg .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.tg .chart{position:relative;width:100%;min-height:240px}
+.tg .chart svg{display:block;width:100%}
+.tg .chart text{font-size:11px;fill:var(--cds-text-secondary)}
+.tg .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 8px;font-size:var(--cds-font-size-caption);max-width:280px;z-index:5}
+.tg .tip b{display:block;color:var(--color-fg)}
+.tg .tip span{color:var(--cds-text-secondary)}
+.tg .legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:var(--cds-gap-xs) 0 var(--cds-gap-sm)}
+.tg .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.tg .legend i.line{border-radius:0;height:2px;width:16px;vertical-align:3px}
+.tg .row{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;margin-bottom:var(--cds-gap-sm)}
+.tg input.tg-search{font:inherit;padding:4px 8px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg);min-width:200px}
+.tg .tablewrap{overflow-x:auto;max-height:520px;overflow-y:auto}
+.tg table{border-collapse:collapse;font-size:var(--cds-font-size-caption);width:100%}
+.tg th,.tg td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.tg th{position:sticky;top:0;background:var(--color-panel);font-weight:var(--cds-font-weight-medium)}
+.tg td.name{font-weight:var(--cds-font-weight-medium);white-space:nowrap}
+.tg .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:var(--cds-gap-lg)}
+.tg details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+</style>
+
+<div class="tg">
+  <header id="top">
+    <h1>Frontier robotics &amp; OR talent graph</h1>
+    <p class="lede">Of the <b data-draw="h-people" data-source="headline" data-field="value" data-where="metric=people">—</b> people tracked, <b data-draw="h-alumni" data-source="headline" data-field="value" data-where="metric=google_alumni">—</b> came through Google Brain/DeepMind, and they now work at <b data-draw="h-orgs" data-source="headline" data-field="value" data-where="metric=google_alumni_orgs">—</b> different companies. The way in is the startups those alumni and their PhD students run, which hire from a handful of university labs.</p>
+  </header>
+
+  <section class="card" id="flows-card">
+    <h2>Google Brain/DeepMind is the biggest feeder of frontier robotics startups</h2>
+    <p class="sub">Each band is one or more people moving from an earlier employer (left) to where they work now (right). Band width = people. Point at a band for names. Source: people.csv, 79 curated people, prior employers as listed.</p>
+    <div class="chart dash-skeleton" data-draw="flows" data-source="flows" style="min-height:520px"></div>
+  </section>
+
+  <section class="card" id="network-card">
+    <h2>The network clusters around Google Brain/DeepMind, Stanford and UC Berkeley</h2>
+    <p class="sub">People (small dots) linked to the organizations they work at, worked at, or did a PhD at, and to their advisors when the advisor is also on the list. Point at a dot to light up its links; drag to pan, scroll or pinch to zoom.</p>
+    <div class="row">
+      <select class="dash-select" id="net-filter" aria-label="Which links to show">
+        <option value="all">All links</option>
+        <option value="jobs">Jobs only (now and before)</option>
+        <option value="school">PhD school and advisors only</option>
+      </select>
+    </div>
+    <div class="legend" id="net-legend">
+      <span><i data-swatch="0"></i>Big AI lab</span>
+      <span><i data-swatch="1"></i>University</span>
+      <span><i data-swatch="2"></i>Startup / other</span>
+      <span><i data-swatch="3"></i>Big tech</span>
+      <span><i data-swatch="person"></i>Person</span>
+      <span><i class="line" data-swatch="advised"></i>Advised by</span>
+      <span><i class="line" data-swatch="phd"></i>PhD at</span>
+    </div>
+    <div class="chart dash-skeleton" data-draw="network" data-source="nodes edges" style="min-height:360px"></div>
+  </section>
+
+  <div class="grid2">
+    <section class="card" id="advisors-card">
+      <h2>Levine and Finn trained the most people on this list</h2>
+      <p class="sub">PhD and postdoc advisors named in people.csv, counted over the 79 curated people.</p>
+      <div class="chart dash-skeleton" data-draw="advisors" data-source="advisors" style="min-height:260px"></div>
+    </section>
+    <section class="card" id="pool-card">
+      <h2>Most of the paper-record pool is likely still at the company</h2>
+      <p class="sub">601 people found on lab papers. "Likely" = latest OpenAlex institution matches, or they listed the company on a 2026 paper. "Check" = OpenAlex shows another latest institution.</p>
+      <div class="legend" id="pool-legend">
+        <span><i data-swatch="ok"></i>Likely still there</span>
+        <span><i data-swatch="warn"></i>Check</span>
+        <span><i data-swatch="muted"></i>Unknown</span>
+      </div>
+      <div class="chart dash-skeleton" data-draw="pool" data-source="pool" style="min-height:260px"></div>
+    </section>
+  </div>
+
+  <section class="card" id="feeders-card">
+    <h2>Each lab recruits from its founders' universities: Physical Intelligence from Berkeley, Skild from CMU, Field AI from Caltech</h2>
+    <p class="sub">For each company's paper authors, how many also list each institution somewhere in their OpenAlex affiliation history (2024–2026 papers). Darker = larger share of that company's people.</p>
+    <div class="chart dash-skeleton" data-draw="feeders" data-source="feeders" style="min-height:320px"></div>
+  </section>
+
+  <section class="card" id="people-card">
+    <h2>Who is who</h2>
+    <div class="row"><input class="tg-search" id="people-search" type="search" placeholder="Filter by name, company, school…" aria-label="Filter people"></div>
+    <div class="tablewrap">
+      <table data-source="people" data-row-key="name">
+        <thead><tr><th data-field="name">Name</th><th data-field="org_now">Now</th><th data-field="prior_orgs">Before</th><th data-field="phd_school">PhD</th><th data-field="advisor">Advisor</th><th data-field="entry_path">Entry path</th><th data-field="linkedin_headline">LinkedIn headline (2026-12-09)</th></tr></thead>
+        <tbody data-draw="people-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details id="notes"><summary>How this was built</summary>
+    <p>Curated people: people.csv (79), with prior employers, PhD school and advisor from homepages, frontierlist and news, and LinkedIn headlines read from search-engine results. Organization names are merged (Google Brain, Google DeepMind, Google X and Google robotics count as one). Pool: people_pool.csv (601 authors of 20 flagship lab papers, plus OpenAlex self-reported affiliations). A prior employer means the person worked there at some point, not that they moved directly.</p>
+  </details>
+</div>
+
+<script>
+window.TG = (() => {
+  const C = () => dash.colors;
+  const kindColor = (k) => ({'big lab': C()[0], university: C()[1], 'startup / other': C()[2], 'big tech': C()[3]}[k] || C()[2]);
+  const status = (el, d, what) => {
+    if (d.status === 'ok') { el.classList.remove('dash-skeleton'); return true; }
+    if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+    el.replaceChildren(); el.textContent = d.status === 'error' ? `Could not load ${what}.` : '—';
+    return false;
+  };
+  const tip = (el) => { const t = document.createElement('div'); t.className = 'tip'; t.hidden = true; el.appendChild(t); return t; };
+  const showTip = (el, t, ev, title, body) => {
+    t.replaceChildren(); const b = document.createElement('b'); b.textContent = title; t.appendChild(b);
+    if (body) { const s = document.createElement('span'); s.textContent = body; t.appendChild(s); }
+    t.hidden = false; const r = el.getBoundingClientRect(); let x = ev.clientX - r.left + 12, y = ev.clientY - r.top + 12;
+    if (x + 290 > r.width) x = Math.max(0, ev.clientX - r.left - 290);
+    t.style.left = x + 'px'; t.style.top = y + 'px';
+  };
+  const measure = (svg, labels) => { const t = svg.append('text').style('font-size', '11px'); let m = 0; labels.forEach((l) => { t.text(l); m = Math.max(m, t.node().getComputedTextLength()); }); t.remove(); return m; };
+  return {kindColor, status, tip, showTip, measure};
+})();
+
+dash.calc('headline', {
+  inputs: ['people'],
+  title: 'Headline counts',
+  description: 'People tracked, how many list Google Brain/DeepMind as a prior employer, and how many different companies those alumni work at now.',
+  fn: (people) => {
+    const alumni = people.filter((p) => (p.prior_orgs || '').includes('Google Brain/DeepMind'));
+    return [
+      {metric: 'people', value: people.length},
+      {metric: 'google_alumni', value: alumni.length},
+      {metric: 'google_alumni_orgs', value: new Set(alumni.map((p) => p.org_now)).size},
+    ];
+  },
+});
+
+dash.calc('advisors', {
+  inputs: ['people'],
+  title: 'Advisees per advisor',
+  description: 'Counts each advisor named in a person’s advisor field (several per person allowed).',
+  fn: (people) => {
+    const m = new Map();
+    people.forEach((p) => (p.advisor || '').split(';').map((s) => s.trim()).filter(Boolean).forEach((a) => {
+      if (!m.has(a)) m.set(a, []); m.get(a).push(p.name);
+    }));
+    return [...m].map(([advisor, names]) => ({advisor, advisees: names.length, names: names.join(', ')}))
+      .sort((a, b) => b.advisees - a.advisees || a.advisor.localeCompare(b.advisor));
+  },
+});
+
+['people', 'alumni', 'orgs'].forEach((k) => {
+  const metric = {people: 'people', alumni: 'google_alumni', orgs: 'google_alumni_orgs'}[k];
+  dash.draw('h-' + k, (el) => {
+    const d = dash.data('headline');
+    const row = d.status === 'ok' && d.data.find((r) => r.metric === metric);
+    el.textContent = row ? d3.format(',')(row.value) : '—';
+  });
+});
+
+document.querySelectorAll('[data-swatch]').forEach((i) => {
+  const k = i.getAttribute('data-swatch');
+  const map = {person: 'var(--color-fg-muted)', advised: dash.colors[4] || dash.colors[0], phd: 'var(--cds-chart-muted)', ok: 'var(--color-ok)', warn: 'var(--color-warn)', muted: 'var(--cds-chart-muted)'};
+  i.style.background = map[k] || dash.colors[+k];
+});
+</script>
+
+<script>
+dash.draw('flows', (el) => {
+  const d = dash.data('flows');
+  if (!TG.status(el, d, 'the flow data')) return;
+  el.replaceChildren();
+  const rows = d.data.map((r) => ({...r, people: +r.people}));
+  const W = Math.max(320, el.clientWidth), unit = W < 520 ? 8 : 10, gap = 5;
+  const left = d3.rollups(rows, (v) => d3.sum(v, (r) => r.people), (r) => r.from_org).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const right = d3.rollups(rows, (v) => d3.sum(v, (r) => r.people), (r) => r.to_org).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const total = d3.sum(rows, (r) => r.people);
+  const H = Math.max(total * unit + gap * (Math.max(left.length, right.length) - 1), 200) + 4;
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
+    .attr('role', 'img').attr('aria-label', 'Flow from earlier employers to current employers of the 79 curated people');
+  const lab = (n, v) => `${n} (${v})`;
+  const ml = Math.min(W * 0.34, TG.measure(svg, left.map(([n, v]) => lab(n, v))) + 10);
+  const mr = Math.min(W * 0.34, TG.measure(svg, right.map(([n, v]) => lab(n, v))) + 10);
+  const x0 = ml, x1 = W - mr, nw = 8;
+  const lay = (list, total2) => { const extra = (H - 4 - total2 * unit) / Math.max(1, list.length - 1); let y = 2; const m = new Map(); list.forEach(([n, v]) => { m.set(n, {y, h: v * unit, off: 0}); y += v * unit + extra; }); return m; };
+  const L = lay(left, total), R = lay(right, total);
+  const top = left.slice(0, 5).map((d) => d[0]);
+  const col = (o) => { const i = top.indexOf(o); return i >= 0 ? dash.colors[i] : 'var(--cds-chart-muted)'; };
+  const t = TG.tip(el);
+  const ordered = [...rows].sort((a, b) => right.findIndex((r) => r[0] === a.to_org) - right.findIndex((r) => r[0] === b.to_org));
+  const link = d3.linkHorizontal();
+  svg.append('g').selectAll('path').data(ordered).join('path')
+    .attr('d', (r) => { const s = L.get(r.from_org), e = R.get(r.to_org), w = r.people * unit;
+      const sy = s.y + s.off + w / 2, ty = e.y + e.off + w / 2; s.off += w; e.off += w;
+      return link({source: [x0 + nw, sy], target: [x1 - nw, ty]}); })
+    .attr('fill', 'none').style('stroke', (r) => col(r.from_org)).attr('stroke-width', (r) => Math.max(1, r.people * unit - 1)).attr('stroke-opacity', 0.35)
+    .on('pointermove', function (ev, r) { d3.select(this).attr('stroke-opacity', 0.7); TG.showTip(el, t, ev, `${r.from_org} → ${r.to_org}: ${r.people}`, r.names); })
+    .on('pointerleave', function () { d3.select(this).attr('stroke-opacity', 0.35); t.hidden = true; });
+  const side = (m, list, x, anchor, dx) => {
+    const g = svg.append('g');
+    g.selectAll('rect').data(list).join('rect').attr('x', x).attr('width', nw).attr('y', ([n]) => m.get(n).y).attr('height', ([n]) => Math.max(1, m.get(n).h))
+      .style('fill', ([n]) => anchor === 'end' ? col(n) : 'var(--color-fg-muted)');
+    const room = (anchor === 'end' ? ml : mr) - 8;
+    g.selectAll('text').data(list).join('text').attr('x', x + dx).attr('y', ([n]) => m.get(n).y + m.get(n).h / 2).attr('dy', '0.32em').attr('text-anchor', anchor)
+      .text(([n, v]) => lab(n, v)).each(function ([n, v]) { let s = n; while (this.getComputedTextLength() > room && s.length > 4) { s = s.slice(0, -2); this.textContent = `${s}… (${v})`; } });
+  };
+  side(L, left, x0, 'end', -4); side(R, right, x1 - nw, 'start', nw + 4);
+});
+</script>
+
+<script>
+(() => {
+  let filter = 'all';
+  document.querySelectorAll('#net-filter').forEach((s) => s.addEventListener('change', () => { filter = s.value; dash.draw('network'); }));
+  window.TG.netFilter = () => filter;
+})();
+dash.draw('network', {
+  mount: (el) => ({t: null}),
+  update: (el, made) => {
+    const n = dash.data('nodes'), e = dash.data('edges');
+    if (!TG.status(el, n.status !== 'ok' ? n : e, 'the network')) return;
+    el.replaceChildren(); made.t = TG.tip(el);
+    const f = TG.netFilter();
+    const keep = (k) => f === 'all' || (f === 'jobs' ? (k === 'works at' || k === 'worked at' || k === 'left') : (k === 'PhD at' || k === 'advised by'));
+    const links = e.data.filter((l) => keep(l.kind)).map((l) => ({...l}));
+    const used = new Set(); links.forEach((l) => { used.add(l.source); used.add(l.target); });
+    const nodes = n.data.filter((d) => d.type === 'person' || used.has(d.id)).map((d) => ({...d}));
+    const deg = new Map(); links.forEach((l) => { deg.set(l.source, (deg.get(l.source) || 0) + 1); deg.set(l.target, (deg.get(l.target) || 0) + 1); });
+    const r = (d) => d.type === 'org' ? 4 + Math.sqrt(deg.get(d.id) || 1) * 2.6 : 3.5;
+    const W = Math.max(320, el.clientWidth);
+    const sim = d3.forceSimulation(nodes)
+      .force('link', d3.forceLink(links).id((d) => d.id).distance((l) => l.kind === 'PhD at' ? 70 : l.kind === 'worked at' ? 55 : 35).strength(0.6))
+      .force('charge', d3.forceManyBody().strength((d) => d.type === 'org' ? -160 : -40))
+      .force('collide', d3.forceCollide((d) => r(d) + 2)).force('x', d3.forceX(0).strength(0.05)).force('y', d3.forceY(0).strength(0.07)).stop();
+    for (let i = 0; i < 320; i++) sim.tick();
+    const xs = d3.extent(nodes, (d) => d.x), ys = d3.extent(nodes, (d) => d.y), pad = 30;
+    const H = Math.round(Math.max(360, Math.min(640, (W - 2 * pad) * (ys[1] - ys[0]) / (xs[1] - xs[0] || 1) + 2 * pad)));
+    const k = Math.min((W - 2 * pad) / (xs[1] - xs[0] || 1), (H - 2 * pad) / (ys[1] - ys[0] || 1));
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img')
+      .attr('aria-label', 'Network of people and organizations: jobs, PhD schools and advisors');
+    const g = svg.append('g');
+    const X = (d) => pad + (d.x - xs[0]) * k, Y = (d) => pad + (d.y - ys[0]) * k;
+    const stroke = (l) => l.kind === 'advised by' ? (dash.colors[4] || dash.colors[0]) : 'var(--cds-chart-muted)';
+    const ln = g.append('g').selectAll('line').data(links).join('line')
+      .attr('x1', (l) => X(l.source)).attr('y1', (l) => Y(l.source)).attr('x2', (l) => X(l.target)).attr('y2', (l) => Y(l.target))
+      .style('stroke', stroke).attr('stroke-width', (l) => l.kind === 'advised by' ? 1.6 : 1).attr('stroke-opacity', (l) => l.kind === 'worked at' ? 0.45 : 0.7)
+      .attr('stroke-dasharray', (l) => l.kind === 'PhD at' ? '3 3' : l.kind === 'left' ? '1 3' : null);
+    const nb = new Map(nodes.map((d) => [d.id, new Set([d.id])]));
+    links.forEach((l) => { nb.get(l.source.id).add(l.target.id); nb.get(l.target.id).add(l.source.id); });
+    const dot = g.append('g').selectAll('circle').data(nodes).join('circle').attr('cx', X).attr('cy', Y).attr('r', r)
+      .style('fill', (d) => d.type === 'org' ? TG.kindColor(d.group) : 'var(--color-fg-muted)').style('stroke', 'var(--color-panel)').attr('stroke-width', 1);
+    const big = nodes.filter((d) => d.type === 'org' && (deg.get(d.id) || 0) >= 3);
+    const lbl = g.append('g').selectAll('text').data(big).join('text').attr('x', X).attr('y', (d) => Y(d) - r(d) - 3).attr('text-anchor', 'middle')
+      .style('fill', 'var(--color-fg)').style('font-weight', 500).text((d) => d.id);
+    const reset = () => { dot.attr('opacity', 1); ln.attr('opacity', 1); lbl.attr('opacity', 1); made.t.hidden = true; };
+    dot.on('pointermove', (ev, d) => {
+      const s = nb.get(d.id);
+      dot.attr('opacity', (o) => s.has(o.id) ? 1 : 0.12); lbl.attr('opacity', (o) => s.has(o.id) ? 1 : 0.15);
+      ln.attr('opacity', (l) => l.source.id === d.id || l.target.id === d.id ? 1 : 0.05);
+      const rel = links.filter((l) => l.source.id === d.id || l.target.id === d.id).map((l) => l.source.id === d.id ? `${l.kind} ${l.target.id}` : `${l.source.id} (${l.kind})`);
+      TG.showTip(el, made.t, ev, d.type === 'org' ? `${d.id} · ${deg.get(d.id) || 0} links` : `${d.id} · ${d.group}`, rel.slice(0, 14).join('; ') + (rel.length > 14 ? ` … +${rel.length - 14}` : ''));
+    }).on('pointerleave', reset);
+    svg.call(d3.zoom().scaleExtent([0.5, 6]).on('zoom', (ev) => g.attr('transform', ev.transform)));
+  },
+});
+</script>
+
+<script>
+dash.draw('advisors', (el) => {
+  const d = dash.data('advisors');
+  if (!TG.status(el, d, 'advisors')) return;
+  el.replaceChildren();
+  const rows = d.data.filter((r) => r.advisees >= 2);
+  const W = Math.max(280, el.clientWidth), bh = 24, H = rows.length * bh + 8;
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Advisors by number of advisees on the list');
+  const ml = TG.measure(svg, rows.map((r) => r.advisor)) + 10;
+  const x = d3.scaleLinear([0, d3.max(rows, (r) => r.advisees)], [0, W - ml - 30]);
+  const t = TG.tip(el);
+  const g = svg.selectAll('g').data(rows).join('g').attr('transform', (r, i) => `translate(0,${i * bh + 4})`);
+  g.append('text').attr('x', ml - 6).attr('y', bh / 2 - 2).attr('dy', '0.32em').attr('text-anchor', 'end').text((r) => r.advisor);
+  g.append('rect').attr('x', ml).attr('height', bh - 8).attr('width', (r) => x(r.advisees)).style('fill', dash.colors[0])
+    .on('pointermove', (ev, r) => TG.showTip(el, t, ev, `${r.advisor}: ${r.advisees}`, r.names)).on('pointerleave', () => { t.hidden = true; });
+  g.append('text').attr('x', (r) => ml + x(r.advisees) + 4).attr('y', bh / 2 - 2).attr('dy', '0.32em').text((r) => r.advisees);
+});
+
+dash.draw('pool', (el) => {
+  const d = dash.data('pool');
+  if (!TG.status(el, d, 'the pool summary')) return;
+  el.replaceChildren();
+  const rows = d.data.map((r) => ({...r, people: +r.people, likely_still_there: +r.likely_still_there, check: +r.check, unknown: +r.unknown})).filter((r) => r.people >= 10);
+  const keys = [['likely_still_there', 'var(--color-ok)', 'likely'], ['check', 'var(--color-warn)', 'check'], ['unknown', 'var(--cds-chart-muted)', 'unknown']];
+  const W = Math.max(280, el.clientWidth), bh = 24, H = rows.length * bh + 8;
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Pool people per company by whether they are likely still there');
+  const ml = TG.measure(svg, rows.map((r) => r.company)) + 10;
+  const x = d3.scaleLinear([0, d3.max(rows, (r) => r.people)], [0, W - ml - 34]);
+  const t = TG.tip(el);
+  rows.forEach((r, i) => {
+    const y = i * bh + 4; let acc = 0;
+    svg.append('text').attr('x', ml - 6).attr('y', y + bh / 2 - 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(r.company);
+    keys.forEach(([k, c, label]) => {
+      svg.append('rect').attr('x', ml + x(acc)).attr('y', y).attr('height', bh - 8).attr('width', x(r[k])).style('fill', c)
+        .on('pointermove', (ev) => TG.showTip(el, t, ev, r.company, `${r.likely_still_there} likely · ${r.check} check · ${r.unknown} unknown (of ${r.people})`))
+        .on('pointerleave', () => { t.hidden = true; });
+      acc += r[k];
+    });
+    svg.append('text').attr('x', ml + x(r.people) + 4).attr('y', y + bh / 2 - 2).attr('dy', '0.32em').text(r.people);
+  });
+});
+
+dash.draw('feeders', (el) => {
+  const d = dash.data('feeders');
+  if (!TG.status(el, d, 'the feeder matrix')) return;
+  el.replaceChildren();
+  const rows = d.data.map((r) => ({...r, people: +r.people, company_people: +r.company_people}));
+  const comps = [...new Set(rows.map((r) => r.company))], insts = [...new Set(rows.map((r) => r.institution))];
+  const W = Math.max(320, el.clientWidth);
+  const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Heatmap of companies by institutions in their people’s affiliation history');
+  const ml = TG.measure(svg, comps) + 10, mt = Math.min(150, TG.measure(svg, insts) * 0.72 + 14);
+  const cw = (W - ml - 8) / insts.length, ch = Math.max(20, Math.min(30, cw));
+  const H = mt + comps.length * ch + 4;
+  svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+  const t = TG.tip(el);
+  insts.forEach((s, j) => svg.append('text').attr('transform', `translate(${ml + j * cw + cw / 2},${mt - 6}) rotate(-45)`).text(s.length > 22 ? s.slice(0, 21) + '…' : s));
+  comps.forEach((c, i) => svg.append('text').attr('x', ml - 6).attr('y', mt + i * ch + ch / 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(c));
+  svg.selectAll('rect').data(rows).join('rect')
+    .attr('x', (r) => ml + insts.indexOf(r.institution) * cw + 1).attr('y', (r) => mt + comps.indexOf(r.company) * ch + 1)
+    .attr('width', cw - 2).attr('height', ch - 2).style('fill', dash.colors[0])
+    .attr('fill-opacity', (r) => r.people ? 0.12 + 0.88 * Math.min(1, r.people / r.company_people / 0.25) : 0.04)
+    .on('pointermove', (ev, r) => TG.showTip(el, t, ev, `${r.company} × ${r.institution}`, `${r.people} of ${r.company_people} people (${d3.format('.0%')(r.people / r.company_people)})`))
+    .on('pointerleave', () => { t.hidden = true; });
+  if (cw >= 18) svg.selectAll('text.v').data(rows.filter((r) => r.people > 0)).join('text').attr('class', 'v')
+    .attr('x', (r) => ml + insts.indexOf(r.institution) * cw + cw / 2).attr('y', (r) => mt + comps.indexOf(r.company) * ch + ch / 2).attr('dy', '0.32em')
+    .attr('text-anchor', 'middle').style('fill', (r) => r.people / r.company_people > 0.14 ? 'var(--color-bg)' : 'var(--color-fg)').text((r) => r.people);
+});
+</script>
+
+<script>
+(() => { document.querySelectorAll('#people-search').forEach((i) => i.addEventListener('input', () => dash.draw('people-rows'))); })();
+dash.draw('people-rows', (tb) => {
+  const d = dash.data('people');
+  tb.replaceChildren();
+  if (d.status !== 'ok') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 7; td.textContent = d.status === 'error' ? 'Could not load people.' : 'Loading…'; return; }
+  const q = ((document.getElementById('people-search') || {}).value || '').toLowerCase();
+  const cols = ['name', 'org_now', 'prior_orgs', 'phd_school', 'advisor', 'entry_path', 'linkedin_headline'];
+  d.data.filter((r) => !q || cols.some((c) => String(r[c] || '').toLowerCase().includes(q))).forEach((r) => {
+    const tr = tb.insertRow(); tr.setAttribute('data-key', encodeURIComponent(r.name));
+    cols.forEach((c, i) => { const td = tr.insertCell(); td.textContent = r[c] || ''; if (!i) td.className = 'name'; });
+  });
+});
+</script>
