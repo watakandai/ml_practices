@@ -1,0 +1,592 @@
+name,company,in_curated_list,n_records,sources,strength,last_seen,evidence
+Nevin Taylor,1X,,1,OpenAlex affiliation,self-reported affiliation,2026-10-02,"Effects of Fracture Surface Cleaning on the Integrity and Preservation of Steel  | affil: 1X Technologies, Palo Alto, CA, USA"
+Pieter Abbeel,Amazon FAR,Y,7,OpenAlex affiliation,self-reported affiliation,2026-11-30,"Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Trackin | affil: Amazon FAR (Frontier AI & Robotics"
+Guanya Shi,Amazon FAR,,6,OpenAlex affiliation,self-reported affiliation,2026-11-30,"Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Trackin | affil: Amazon FAR (Frontier AI & Robotics"
+Rocky Duan,Amazon FAR,Y,6,OpenAlex affiliation,self-reported affiliation,2026-11-30,"Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Trackin | affil: Amazon FAR (Frontier AI & Robotics"
+Carmelo Sferrazza,Amazon FAR,,5,OpenAlex affiliation,self-reported affiliation,2026-11-30,"Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Trackin | affil: Amazon FAR (Frontier AI & Robotics"
+Anusha Nagabandi,Amazon FAR,,2,OpenAlex affiliation,self-reported affiliation,2026-06-01,Residual Off-Policy RL for Finetuning Behavior Cloning Policies | affil: Amazon FAR (Frontier AI & Robotics)
+Haozhi Qi,Amazon FAR,,2,OpenAlex affiliation,self-reported affiliation,2026-10-26,Learning Force-Reactive Humanoid Loco-Manipulation | affil: Amazon FAR (Frontier AI & Robotics) ; University of Chicago FLoRe
+Jinkun Cao,Amazon FAR,,2,OpenAlex affiliation,self-reported affiliation,2026-11-30,"Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Trackin | affil: Amazon FAR (Frontier AI & Robotics"
+Shibo Zhao,Amazon FAR,,2,OpenAlex affiliation,self-reported affiliation,2026-11-30,"Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Trackin | affil: Amazon FAR (Frontier AI & Robotics"
+Xiaofeng Guo,Amazon FAR,,2,OpenAlex affiliation,self-reported affiliation,2026-10-26,Learning Force-Reactive Humanoid Loco-Manipulation | affil: Amazon FAR (Frontier AI & Robotics)
+Yan Duan,Amazon FAR,,2,OpenAlex affiliation,self-reported affiliation,2026-06-01,Learning to Design Soft Hands using Reward Models | affil: Amazon FAR (Frontier AI & Robotics)
+Zhenyu Jiang,Amazon FAR,,2,OpenAlex affiliation,self-reported affiliation,2026-09-30,SimEX: Simulation-Integrated Robotics AutoResearch | affil: Amazon FAR (Frontier AI & Robotics)
+Adam Setapen,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-11-30,"Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Trackin | affil: Amazon FAR (Frontier AI & Robotics"
+Amber Xie,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-23,"DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection | affil: Amazon FAR (Frontier AI & Robotics) , ; Stanford University , 3 UC San Diego"
+C. Karen Liu,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-02-25,WHOLE: World-Grounded Hand-Object Lifted from Egocentric Videos | affil: Amazon FAR (Frontier AI & Robotics) https ; Stanford University
+Charlie Cheng,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-26,Learning Force-Reactive Humanoid Loco-Manipulation | affil: Amazon FAR (Frontier AI & Robotics)
+Chen Feng,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-26,Learning Force-Reactive Humanoid Loco-Manipulation | affil: Amazon FAR (Frontier AI & Robotics) ; New York University
+"Chen, Xi",Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-04-20,"Weight Decay may matter more than muP for Learning Rate Transfer in Practice | affil: Amazon FAR (Frontier AI & Robotics) ,"
+Jeremy Welborn,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-04-20,"Weight Decay may matter more than muP for Learning Rate Transfer in Practice | affil: Amazon FAR (Frontier AI & Robotics) ,"
+Jiaheng Hu,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-09-30,SimEX: Simulation-Integrated Robotics AutoResearch | affil: Amazon FAR (Frontier AI & Robotics) The University of Texas at Austin
+Jiaman Li,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-02-25,WHOLE: World-Grounded Hand-Object Lifted from Egocentric Videos | affil: Amazon FAR (Frontier AI & Robotics) https
+Jiawei Fu,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-23,"DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection | affil: Amazon FAR (Frontier AI & Robotics) ,"
+Juyue Chen,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2025-12-01,Learning Sim-to-Real Humanoid Locomotion in 15 Minutes | affil: Amazon FAR (Frontier AI & Robotics
+Karen Liu,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-11-30,"Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Trackin | affil: Amazon FAR (Frontier AI & Robotics"
+Koushil Sreenath,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-14,When Do Discrete Actions Make Good Continuous Controllers? | affil: Amazon FAR (Frontier AI & Robotics)
+Lars Ankile,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-06-01,Residual Off-Policy RL for Finetuning Behavior Cloning Policies | affil: Amazon FAR (Frontier AI & Robotics)
+Max Simchowitz,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-14,When Do Discrete Actions Make Good Continuous Controllers? | affil: Amazon FAR (Frontier AI & Robotics) ; Carnegie Mellon University
+Peter Stone,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-09-30,SimEX: Simulation-Integrated Robotics AutoResearch | affil: Amazon FAR (Frontier AI & Robotics) The University of Texas at Austin
+Roberto Martín-Martín,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-09-30,SimEX: Simulation-Integrated Robotics AutoResearch | affil: Amazon FAR (Frontier AI & Robotics) The University of Texas at Austin
+Ruihan Yang,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-26,Learning Force-Reactive Humanoid Loco-Manipulation | affil: Amazon FAR (Frontier AI & Robotics)
+Sihang Li,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-26,Learning Force-Reactive Humanoid Loco-Manipulation | affil: Amazon FAR (Frontier AI & Robotics) ; New York University
+Soham Dasgupta,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-14,When Do Discrete Actions Make Good Continuous Controllers? | affil: Amazon FAR (Frontier AI & Robotics) ; Carnegie Mellon University
+Xi Chen,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-14,When Do Discrete Actions Make Good Continuous Controllers? | affil: Amazon FAR (Frontier AI & Robotics)
+Xinyang Zhang,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-14,When Do Discrete Actions Make Good Continuous Controllers? | affil: Amazon FAR (Frontier AI & Robotics)
+Yang Liu,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-04-20,"Weight Decay may matter more than muP for Learning Rate Transfer in Practice | affil: Amazon FAR (Frontier AI & Robotics) ,"
+Yen‐Jen Wang,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-11-02,Energy-Based Policy Orchestration | affil: Amazon Frontier AI & Robotics ; MIT CSAIL
+Younggyo Seo,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2025-12-01,Learning Sim-to-Real Humanoid Locomotion in 15 Minutes | affil: Amazon FAR (Frontier AI & Robotics
+Zeji Yi,Amazon FAR,,1,OpenAlex affiliation,self-reported affiliation,2026-10-14,When Do Discrete Actions Make Good Continuous Controllers? | affil: Amazon FAR (Frontier AI & Robotics) ; Carnegie Mellon University
+Christopher J. Hansen,Covariant,,1,OpenAlex affiliation,self-reported affiliation,2024-02-19,"Semi-Blind Channel Estimation on 802.11 OFDM Data Symbols | affil: Covariant Corporation, Los Altos, CA, USA"
+Jayson King-Ori,Covariant,,1,OpenAlex affiliation,self-reported affiliation,2024-02-08,"The effect of transcutaneous spinal cord stimulation on the balance and neurophy | affil: Deployment Roboticist, Covariant AI, Emeryville, CA, USA"
+Hung-Ju Wang,Dyna Robotics,,1,OpenAlex affiliation,self-reported affiliation,2026-04-20,Tether: Autonomous Functional Play with Correspondence-Driven Trajectory Warping | affil: Dyna Robotics ; University of Pennsylvania
+Yecheng Jason Ma,Dyna Robotics,,1,OpenAlex affiliation,self-reported affiliation,2026-04-20,Tether: Autonomous Functional Play with Correspondence-Driven Trajectory Warping | affil: Dyna Robotics ; University of Pennsylvania
+Ali–akbar Agha–mohammadi,Field AI,,11,OpenAlex affiliation,self-reported affiliation,2026-06-07,FALCON: Learning Force-Adaptive Humanoid Loco-Manipulation | affil: Field AI
+Shayegan Omidshafiei,Field AI,,7,OpenAlex affiliation,self-reported affiliation,2026-06-07,FALCON: Learning Force-Adaptive Humanoid Loco-Manipulation | affil: Field AI
+Amirreza Shaban,Field AI,,4,OpenAlex affiliation,self-reported affiliation,2026-07-13,"TravSUITE: Traversability via Self-Supervised, Uncertainty-Aware IRL and Terrain | affil: Field AI"
+David Fan,Field AI,,4,OpenAlex affiliation,self-reported affiliation,2026-09-01,Distilling Global Traversability Priors for Image-based Affordance Prediction in | affil: Field AI
+Sung Kyun Kim,Field AI,,4,OpenAlex affiliation,self-reported affiliation,2025-10-07,"Enter the Mind Palace: Reasoning and Planning for Long-term Active Embodied Ques | affil: Field AI ,"
+Chanyoung Chung,Field AI,,3,OpenAlex affiliation,self-reported affiliation,2025-08-17,"Pixels-to-Graph: Real-time Integration of Building Information Models and Scene  | affil: Field AI,Mission Viejo,CA,USA"
+David D. Fan,Field AI,,3,OpenAlex affiliation,self-reported affiliation,2025-10-07,"Enter the Mind Palace: Reasoning and Planning for Long-term Active Embodied Ques | affil: Field AI ,"
+Dong-Ki Kim,Field AI,,3,OpenAlex affiliation,self-reported affiliation,2026-06-01,Ventura: Adapting Image Diffusion Models for Unified Task Conditioned Navigation | affil: Field AI
+Andrzej Reinke,Field AI,,2,OpenAlex affiliation,self-reported affiliation,2026-06-01,"World Model Failure Classification and Anomaly Detection for Autonomous Inspecti | affil: Field AI, Mission Viejo, CA, USA"
+Jay Patrikar,Field AI,,2,OpenAlex affiliation,self-reported affiliation,2025-09-23,The Case for Negative Data: From Crash Reports to Counterfactuals for Reasonable | affil: Field AI
+Matteo Palieri,Field AI,,2,OpenAlex affiliation,self-reported affiliation,2025-08-17,"Pixels-to-Graph: Real-time Integration of Building Information Models and Scene  | affil: Field AI,Mission Viejo,CA,USA"
+Oriana Peltzer,Field AI,,2,OpenAlex affiliation,self-reported affiliation,2025-10-07,"Enter the Mind Palace: Reasoning and Planning for Long-term Active Embodied Ques | affil: Field AI ,"
+Sebastian Scherer,Field AI,,2,OpenAlex affiliation,self-reported affiliation,2025-11-18,Co-Me: Confidence-Guided Token Merging for Visual Geometric Transformers | affil: Carnegie Mellon University ; Field AI
+Sung-Kyun Kim,Field AI,,2,OpenAlex affiliation,self-reported affiliation,2024-11-12,"Efficient Line-of-Sight Viewpoint Sampling in Complex Environments for Autonomou | affil: Field AI,Mission Viejo,CA,USA,92691"
+Aleksandra Faust,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-07-22,Multi-Agent Reinforcement Learning for Sample-Efficient Deep Neural Network Mapp | affil: University of Washington Genesis Therapeutics Field AI Harvard University
+Bandi Jai Krishna,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-05-19,"SayComply: Grounding Field Robotic Tasks in Operational Compliance Through Retri | affil: Field AI,USA"
+"Chen, Yutian",Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-11-18,Co-Me: Confidence-Guided Token Merging for Visual Geometric Transformers | affil: Carnegie Mellon University ; Field AI
+Deegan Atha,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-01,Distilling Global Traversability Priors for Image-based Affordance Prediction in | affil: Field AI
+Dong Ki Kim,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-10-07,"Enter the Mind Palace: Reasoning and Planning for Long-term Active Embodied Ques | affil: Field AI ,"
+"Krishna, Bandi Jai",Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-10-07,"Enter the Mind Palace: Reasoning and Planning for Long-term Active Embodied Ques | affil: Field AI ,"
+Luca Callari,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2026-06-01,Ventura: Adapting Image Diffusion Models for Unified Task Conditioned Navigation | affil: Field AI
+Muhammad Fadhil Ginting,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-10-07,"Enter the Mind Palace: Reasoning and Planning for Long-term Active Embodied Ques | affil: Field AI , ; Stanford University mind-palace-laeqa"
+Natasha Jaques,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-07-22,Multi-Agent Reinforcement Learning for Sample-Efficient Deep Neural Network Mapp | affil: University of Washington Genesis Therapeutics Field AI Harvard University
+Navid Kayhani,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-10-07,"Enter the Mind Palace: Reasoning and Planning for Long-term Active Embodied Ques | affil: Field AI ,"
+"Patrikar, Jay",Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-11-18,Co-Me: Confidence-Guided Token Merging for Visual Geometric Transformers | affil: Field AI
+Rebecca Martin,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-09-10,"AutoODD: Agentic Audits via Bayesian Red Teaming in Black-Box Models | affil: Carnegie Mellon University , Field AI"
+Shehryar Khattak,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-01,Distilling Global Traversability Priors for Image-based Affordance Prediction in | affil: Field AI
+Srivatsan Krishnan,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2025-07-22,Multi-Agent Reinforcement Learning for Sample-Efficient Deep Neural Network Mapp | affil: University of Washington Genesis Therapeutics Field AI Harvard University
+Xiangyun Meng,Field AI,,1,OpenAlex affiliation,self-reported affiliation,2026-06-01,Ventura: Adapting Image Diffusion Models for Unified Task Conditioned Navigation | affil: Field AI
+B Yang,Figure AI,,1,OpenAlex affiliation,self-reported affiliation,2026-06-22,"Cyclic Graphs and Memoization in Pure $λ$-Calculus | affil: Figure AI Inc. , San Jose , California , USA,"
+Bo Yang,Figure AI,,1,OpenAlex affiliation,self-reported affiliation,2026-02-18,"A Calculus of Inheritance | affil: Figure AI Inc. , San Jose , California , USA, ; USA"
+Shi Bai,Figure AI,,1,OpenAlex affiliation,self-reported affiliation,2024-05-13,"Self-supervised 6-DoF Robot Grasping by Demonstration via Augmented Reality Tele | affil: Figure AI,Sunnyvale,CA,USA"
+Seyed Kamyar Seyed Ghasemipour,Generalist AI,,1,OpenAlex affiliation,self-reported affiliation,2025-01-01,Self-Improving Embodied Foundation Models | affil: Generalist AI
+Yanwei Wang,Generalist AI,,1,OpenAlex affiliation,self-reported affiliation,2026-11-25,"Shared control/autonomy in human-robot interaction: Current trends and the role  | affil: Generalist AI, San Mateo, CA, USA"
+Minchen Li,Genesis AI,,17,OpenAlex affiliation,self-reported affiliation,2026-11-30,"AI-Q: Quadrature by Learned Reconstruction for the Material Point Method | affil: Computer Science Department , Carnegie Mellon University , Pittsburgh , 15213 , "
+Tsun-Hsuan Johnson Wang,Genesis AI,,2,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Alexis Duburcq,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Charles Masson,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2025-01-01,This Time is Different: An Observability Perspective on Time Series Foundation M | affil: Genesis AI
+Gianna Calderon,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Hongxin Zhang,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-07-23,GS-Agent: Creating 4D Physical Worlds With Generative Simulation | affil: Genesis AI ; University of Massachusetts Amherst
+Hugh Nicholas Perkins,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Sanghyun Son,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Trinity Chung,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Xiaowen Qiu,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Xinyu Lu,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Yi-Ling Qiao,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Zhaofeng Luo,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Carnegie Mellon University ; Genesis AI
+Zhehuan Chen,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Zhou Xian,Genesis AI,Y,1,OpenAlex affiliation,self-reported affiliation,2026-07-23,GS-Agent: Creating 4D Physical Worlds With Generative Simulation | affil: Genesis AI
+jaehoon Choi,Genesis AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-23,TAPESIM: Efficient Simulation of Adhesive Tape Dispensing for Robotic Manipulati | affil: Genesis AI
+Amir Yazdanbakhsh,Google DeepMind (AlphaEvolve / OR),,3,arXiv author,mixed (applications),2026-05-28,AI-PROPELLER: Warehouse-Scale Interprocedural Code Layout Optimization with Alph (arXiv 2606.00131)
+Abbas Mehrabian,Google DeepMind (AlphaEvolve / OR),,2,arXiv author,company paper,2026-08-17,Improving the matrix multiplication exponent with modern optimization and AlphaE (arXiv 2608.16884)
+Abigail See,Google DeepMind (AlphaEvolve / OR),,2,arXiv author,company paper,2026-08-17,Improving the matrix multiplication exponent with modern optimization and AlphaE (arXiv 2608.16884)
+Aiden Grossman,Google DeepMind (AlphaEvolve / OR),,2,arXiv author,mixed (applications),2026-05-28,AI-PROPELLER: Warehouse-Scale Interprocedural Code Layout Optimization with Alph (arXiv 2606.00131)
+Alexander Novikov,Google DeepMind (AlphaEvolve / OR),Y,2,arXiv author,company paper,2026-01-28,Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with Al (arXiv 2601.21096)
+Borislav Kozlovskii,Google DeepMind (AlphaEvolve / OR),,2,arXiv author,company paper,2026-08-17,Improving the matrix multiplication exponent with modern optimization and AlphaE (arXiv 2608.16884)
+Emilien Dupont,Google DeepMind (AlphaEvolve / OR),,2,arXiv author,company paper,2026-08-17,Improving the matrix multiplication exponent with modern optimization and AlphaE (arXiv 2608.16884)
+Francisco J. R. Ruiz,Google DeepMind (AlphaEvolve / OR),,2,arXiv author,company paper,2026-08-17,Improving the matrix multiplication exponent with modern optimization and AlphaE (arXiv 2608.16884)
+Marvin Eisenberger,Google DeepMind (AlphaEvolve / OR),,2,arXiv author,company paper,2026-08-17,Improving the matrix multiplication exponent with modern optimization and AlphaE (arXiv 2608.16884)
+Matej Balog,Google DeepMind (AlphaEvolve / OR),Y,2,arXiv author,company paper,2026-08-17,Improving the matrix multiplication exponent with modern optimization and AlphaE (arXiv 2608.16884)
+Mircea Trofin,Google DeepMind (AlphaEvolve / OR),,2,arXiv author,mixed (applications),2026-05-28,AI-PROPELLER: Warehouse-Scale Interprocedural Code Layout Optimization with Alph (arXiv 2606.00131)
+Ngân Vũ,Google DeepMind (AlphaEvolve / OR),,2,arXiv author,company paper,2026-01-28,Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with Al (arXiv 2601.21096)
+Abhradeep Thakurta,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-14,Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs (arXiv 2605.14718)
+Adam Zsolt Wagner,Google DeepMind (AlphaEvolve / OR),Y,1,arXiv author,company paper,2025-06-16,AlphaEvolve: A coding agent for scientific and algorithmic discovery (arXiv 2506.13131)
+Alex Davies,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,company paper,2025-06-16,AlphaEvolve: A coding agent for scientific and algorithmic discovery (arXiv 2506.13131)
+Asra Ali,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-14,Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs (arXiv 2605.14718)
+Baiyu Li,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-14,Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs (arXiv 2605.14718)
+Chaitanya Mamatha Ananda,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-28,AI-PROPELLER: Warehouse-Scale Interprocedural Code Layout Optimization with Alph (arXiv 2606.00131)
+George Holland,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,company paper,2025-06-16,AlphaEvolve: A coding agent for scientific and algorithmic discovery (arXiv 2506.13131)
+Hanna Alam,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-01-28,Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with Al (arXiv 2601.21096)
+Hongzheng Chen,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-01-28,Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with Al (arXiv 2601.21096)
+Jeremy Kun,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-14,Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs (arXiv 2605.14718)
+Jianming Tong,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-14,Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs (arXiv 2605.14718)
+Jonathan Katz,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-14,Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs (arXiv 2605.14718)
+Josh Alman,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-08-17,Improving the matrix multiplication exponent with modern optimization and AlphaE (arXiv 2608.16884)
+Julian Walker,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-14,Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs (arXiv 2605.14718)
+M. Pawan Kumar,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,company paper,2025-06-16,AlphaEvolve: A coding agent for scientific and algorithmic discovery (arXiv 2506.13131)
+Po-Sen Huang,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,company paper,2025-06-16,AlphaEvolve: A coding agent for scientific and algorithmic discovery (arXiv 2506.13131)
+Pushmeet Kohli,Google DeepMind (AlphaEvolve / OR),Y,1,arXiv author,company paper,2025-06-16,AlphaEvolve: A coding agent for scientific and algorithmic discovery (arXiv 2506.13131)
+Rajiv Gupta,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-28,AI-PROPELLER: Warehouse-Scale Interprocedural Code Layout Optimization with Alph (arXiv 2606.00131)
+Renfei Zhou,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-08-17,Improving the matrix multiplication exponent with modern optimization and AlphaE (arXiv 2608.16884)
+Sebastian Nowozin,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,company paper,2025-06-16,AlphaEvolve: A coding agent for scientific and algorithmic discovery (arXiv 2506.13131)
+Sergey Shirobokov,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,company paper,2025-06-16,AlphaEvolve: A coding agent for scientific and algorithmic discovery (arXiv 2506.13131)
+Shruthi Gorantala,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-14,Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs (arXiv 2605.14718)
+Sriraman Tallam,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-28,AI-PROPELLER: Warehouse-Scale Interprocedural Code Layout Optimization with Alph (arXiv 2606.00131)
+Swarat Chaudhuri,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,company paper,2025-06-16,AlphaEvolve: A coding agent for scientific and algorithmic discovery (arXiv 2506.13131)
+Thomas Steinke,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-14,Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs (arXiv 2605.14718)
+Virginia Vassilevska Williams,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-08-17,Improving the matrix multiplication exponent with modern optimization and AlphaE (arXiv 2608.16884)
+Xinliang David Li,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-05-28,AI-PROPELLER: Warehouse-Scale Interprocedural Code Layout Optimization with Alph (arXiv 2606.00131)
+Zhiru Zhang,Google DeepMind (AlphaEvolve / OR),,1,arXiv author,mixed (applications),2026-01-28,Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with Al (arXiv 2601.21096)
+ Gemini Robotics Team,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Allan Zhou,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Anirudha Majumdar,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Carolina Parada,Google DeepMind Robotics,Y,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Coline Devin,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Debidatta Dwibedi,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Dhruv Shah,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Fei Xia,Google DeepMind Robotics,Y,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Isabel Leal,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Jie Tan,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Jinyu Xie,Google DeepMind Robotics,,3,arXiv author,company paper,2026-07-31,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invas (arXiv 2607.29172)
+Krzysztof Choromanski,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Peng Xu,Google DeepMind Robotics,,3,arXiv author,company paper,2026-07-31,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invas (arXiv 2607.29172)
+Sean Kirmani,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Ted Xiao,Google DeepMind Robotics,Y,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Vikas Sindhwani,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Wenhao Yu,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Yilun Du,Google DeepMind Robotics,,3,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Abhishek Jindal,Google DeepMind Robotics,,2,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Acorn Pooley,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Adil Dostmohamed,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Alex X. Lee,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Andrew Marmon,Google DeepMind Robotics,,2,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Annie Xie,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Anthony Brohan,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Antoine Laurens,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Arunkumar Byravan,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Ashwin Balakrishna,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Assaf Hurwitz Michaely,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Atil Iscen,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Ayzaan Wahid,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Brandon Hernaez,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Charles Shu,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Chuyuan Fu,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Claudio Fantacci,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Cody Fong,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Deepali Jain,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Dmitry Kalashnikov,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Emilio Parisotto,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Erik Frey,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Fangchen Liu,Google DeepMind Robotics,,2,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Federico Casarini,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Francesco Nori,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Giulia Vezzani,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Grace Vesom,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Hao-Tien Lewis Chiang,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Jacky Liang,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Jake Varley,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Jean-Baptiste Alayrac,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Jingwei Zhang,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Jonathan Tompson,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Jose Enrique Chen,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Joshua Ainslie,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Kanishka Rao,Google DeepMind Robotics,Y,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Kathryn Shea,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Keerthana Gopalakrishnan,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Ken Caluwaerts,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Konstantinos Bousmalis,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Krista Reymann,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Laura Graesser,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Leonard Hasenclever,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+M. Emre Karagozler,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Marissa Giustina,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Michael Elabd,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Michael Neunert,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Mithun George Jacob,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Mohit Sharma,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Montserrat Gonzalez Arenas,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Nicolas Heess,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Norman Di Palo,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Oriol Vinyals,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Oscar Chang,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Paul Wohlhart,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Rachel Sterneck,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Radu Soricut,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Razvan Surdulescu,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Robert Moreno,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Ruiqi Gao,Google DeepMind Robotics,,2,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Ryan Julian,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Saminda Abeyruwan,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Serkan Cabi,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Sharath Maddineni,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Sherry Yang,Google DeepMind Robotics,,2,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Sichun Xu,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Stefan Welker,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Stefani Karp,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Sudeep Dasari,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Sumeet Singh,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Thomas Buschmann,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Thomas Kipf,Google DeepMind Robotics,,2,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Thomas Lampe,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Tianli Ding,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Tingnan Zhang,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Todor Davchev,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Tsang-Wei Edward Lee,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Wentao Yuan,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Xi Chen,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Ying Xu,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Yuheng Kuang,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Yulia Rubanova,Google DeepMind Robotics,,2,arXiv author,company paper,2025-12-11,Evaluating Gemini Robotics Policies in a Veo World Simulator (arXiv 2512.10675)
+Yuxiang Yang,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Yuxiang Zhou,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Zhuo Xu,Google DeepMind Robotics,,2,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Abbas Abdolmaleki,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Adrian Collister,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Agrim Gupta,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Alessio Quaglino,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Alex Bewley,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Alex Hofer,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Alexander Herzog,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Amaris Paryag,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Caden Lu,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Carl Doersch,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Chase Kew,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Chengda Wu,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Christine Chan,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Danny Driess,Google DeepMind Robotics,Y,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+David B. D'Ambrosio,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+David D'Ambrosio,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+David Rendleman,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Donnie Kim,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Dorsa Sadigh,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Dushyant Rao,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Francesco Romano,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Frank Kim,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Guangyao Zhou,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Guy Lever,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Hari Srikanth,Google DeepMind Robotics,,1,arXiv author,mixed,2026-07-31,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invas (arXiv 2607.29172)
+Haroon Qureshi,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Helen Ran,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Hiu Hong Yu,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Ian Storz,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Isaac Reid,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+J. Chase Kew,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Jan Humplik,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Jasmine Hsu,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Jeff Bingham,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Jerad Kirkland,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Jimmy Yan,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Joss Moore,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Jost Tobias Springenberg,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Joy Ortiz,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Junkyung Kim,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Junli Ren,Google DeepMind Robotics,,1,arXiv author,mixed,2026-07-31,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invas (arXiv 2607.29172)
+Kenneth Oslund,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Kevis-Kokitsi Maninis,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Ksenia Konyushkova,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Li Yang Ku,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Li-Heng Lin,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+London Chappellet-Volpini,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Lu Huang,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Maria Bauza,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Maria Bauza Villalonga,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Markus Wulfmeier,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Masayoshi Tomizuka,Google DeepMind Robotics,,1,arXiv author,mixed,2026-07-31,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invas (arXiv 2607.29172)
+Matija Kecman,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Meet Kirankumar Dave,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Menglin Wu,Google DeepMind Robotics,,1,arXiv author,mixed,2026-07-31,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invas (arXiv 2607.29172)
+Michael Bloesch,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Michiel Blokzijl,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Miguel Rivas,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Mohit Shridhar,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Nathan Batchelor,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Nathan Jew,Google DeepMind Robotics,,1,arXiv author,mixed,2026-07-31,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invas (arXiv 2607.29172)
+Niko Milonopoulos,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Oliver Groth,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Pannag R Sanketi,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Pannag Sanketi,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Pengcheng Wang,Google DeepMind Robotics,,1,arXiv author,mixed,2026-07-31,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invas (arXiv 2607.29172)
+Peter Pastor,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Peter Pastor Sampedro,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Philemon Brakel,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Pierre Sermanet,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+R. Alex Hofer,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Rajkumar Vasudeva Raju,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+René Wagner,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Robert Baruch,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Roland Hafner,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Rui Yao,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Sally Jesmonth,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Sam Haves,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Sandy H. Huang,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Saran Tunyasuvunakool,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Sathish Thoppay Egambaram,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Sergey Yaroshenko,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Sergio Martinez,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Shangbang Long,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Skye Yang,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Stefano Saliceti,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Steven Bohez,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Steven Hansen,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Thomas Power,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Thomas Tian,Google DeepMind Robotics,,1,arXiv author,mixed,2026-07-31,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invas (arXiv 2607.29172)
+Tom Erez,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Travis Armstrong,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Tuan Anh Le,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Vincent Vanhoucke,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Xiaolin Fang,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Yixin Lin,Google DeepMind Robotics,,1,arXiv author,company paper,2025-03-25,Gemini Robotics: Bringing AI into the Physical World (arXiv 2503.20020)
+Yuan Yuan,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+Yuxin Chen,Google DeepMind Robotics,,1,arXiv author,mixed,2026-07-31,CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invas (arXiv 2607.29172)
+Zhiyuan Zhang,Google DeepMind Robotics,,1,arXiv author,company paper,2025-10-02,Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Emb (arXiv 2510.03342)
+ :,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+ NVIDIA,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Ajay Mandlekar,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Ao Zhang,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Avnish Narayan,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Dieter Fox,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Edith Llontop,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Fengyuan Hu,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Fernando Castañeda,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Guanzhi Wang,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Guilin Liu,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Hao Zhang,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Jan Kautz,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Jiannan Xiang,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Jing Wang,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Joel Jang,NVIDIA GEAR,Y,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Johan Bjorck,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Kaushil Kundalia,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Kevin Lin,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Lawrence Lao,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+"Linxi ""Jim"" Fan",NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Loic Magne,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Nikita Cherniadev,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Qi Wang,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Ruijie Zheng,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Runyu Ding,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Scott Reed,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Seonghyeon Ye,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Soroush Nasiriany,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Spencer Huang,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Xingye Da,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Yinzhen Xu,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Yizhou Zhao,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+You Liang Tan,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Yu Fang,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Yuke Zhu,NVIDIA GEAR,Y,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Yuqi Xie,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Zhenjia Xu,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Zhenyu Jiang,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Zhiding Yu,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Zhiqi Li,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Zongyu Lin,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Zu Wang,NVIDIA GEAR,,1,arXiv author,company paper,2025-03-18,GR00T N1: An Open Foundation Model for Generalist Humanoid Robots (arXiv 2503.14734)
+Dzmitry Bahdanau,Periodic Labs,,2,OpenAlex affiliation,self-reported affiliation,2026-11-17,Communicate the Change: Efficient Expert Parallelism via Activation Compression | affil: Mila - Quebec AI Institute ; McGill University ; Periodic Labs
+Ekin D. Cubuk,Periodic Labs,,2,OpenAlex affiliation,self-reported affiliation,2026-02-27,"Search for thermodynamically stable ambient-pressure superconducting hydrides in | affil: Periodic Labs, San Francisco, CA USA"
+Janosh Riebesell,Periodic Labs,,2,OpenAlex affiliation,self-reported affiliation,2026-07-03,"Dyna-Mat: End-to-end benchmarking of foundation machine learning interatomic pot | affil: Periodic Labs , Menlo Park , CA , USA"
+Rishabh Agarwal,Periodic Labs,,2,OpenAlex affiliation,self-reported affiliation,2026-04-20,The Art of Scaling Reinforcement Learning Compute for LLMs | affil: Periodic Labs
+Abhijeet S. Gangan,Periodic Labs,,1,OpenAlex affiliation,self-reported affiliation,2026-07-03,"Dyna-Mat: End-to-end benchmarking of foundation machine learning interatomic pot | affil: Periodic Labs , Menlo Park , CA , USA"
+Arkil Patel,Periodic Labs,,1,OpenAlex affiliation,self-reported affiliation,2026-05-18,Forecasting Downstream Performance of LLMs With Proxy Metrics | affil: Mila -Quebec AI Institute & McGill University Canada CIFAR AI Chair Ω ServiceNow
+Dennis Van der Staay,Periodic Labs,,1,OpenAlex affiliation,self-reported affiliation,2026-09-27,"Multi-Probe Zero Collision Hash (MPZCH): Mitigating Embedding Collisions and Enh | affil: Periodic Labs, Menlo Park, CA, USA"
+Marius Mosbach,Periodic Labs,,1,OpenAlex affiliation,self-reported affiliation,2026-05-18,Forecasting Downstream Performance of LLMs With Proxy Metrics | affil: Mila -Quebec AI Institute & McGill University Canada CIFAR AI Chair Ω ServiceNow
+Shengyi Huang,Periodic Labs,,1,OpenAlex affiliation,self-reported affiliation,2025-01-01,Generalizing Verifiable Instruction Following | affil: Periodic Labs
+Siva Reddy,Periodic Labs,,1,OpenAlex affiliation,self-reported affiliation,2026-05-18,Forecasting Downstream Performance of LLMs With Proxy Metrics | affil: Mila -Quebec AI Institute & McGill University Canada CIFAR AI Chair Ω ServiceNow
+Xiang Fu,Periodic Labs,,1,OpenAlex affiliation,self-reported affiliation,2025-01-01,UMA: A Family of Universal Models for Atoms | affil: Periodic Labs
+Xinpeng Wei,Periodic Labs,,1,OpenAlex affiliation,self-reported affiliation,2026-01-01,Levels of Recursive Self-improvement for Operationalizing Progress on the Path t | affil: Periodic Labs
+Sergey Levine,Physical Intelligence,Y,15,OpenAlex affiliation; arXiv author,company paper,2026-11-03,GSBR: Geometric Support Behavior Regularization for Online RL | affil: Physical Intelligence ; UC Berkeley
+Quan Vuong,Physical Intelligence,Y,14,OpenAlex affiliation; arXiv author,company paper,2026-09-11,"Gripper-Aware Vision Language Action Models | affil: Physical Intelligence, San Francisco, USA"
+Chelsea Finn,Physical Intelligence,Y,11,OpenAlex affiliation; arXiv author,company paper,2026-07-13,Emergence of Human to Robot Transfer in Vision-Language-Action Models | affil: Physical Intelligence
+Allen Z. Ren,Physical Intelligence,,10,OpenAlex affiliation; arXiv author,company paper,2026-10-06,EgoLAP: Learning from Egocentric Human Data through Language-Action Reasoning | affil: Physical Intelligence
+Danny Driess,Physical Intelligence,Y,10,OpenAlex affiliation; arXiv author,company paper,2026-07-13,Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchica | affil: Physical Intelligence
+Karl Pertsch,Physical Intelligence,Y,10,OpenAlex affiliation; arXiv author,company paper,2026-07-13,Emergence of Human to Robot Transfer in Vision-Language-Action Models | affil: Physical Intelligence
+Brian Ichter,Physical Intelligence,Y,9,OpenAlex affiliation; arXiv author,company paper,2026-03-04,"MEM: Multi-Scale Embodied Memory for Vision Language Action Models | affil: Physical Intelligence ,"
+Michael Equi,Physical Intelligence,,7,OpenAlex affiliation; arXiv author,company paper,2026-04-24,RL Token: Bootstrapping Online RL with Vision-Language-Action Models | affil: Physical Intelligence
+Suraj Nair,Physical Intelligence,Y,7,OpenAlex affiliation; arXiv author,company paper,2026-07-13,Emergence of Human to Robot Transfer in Vision-Language-Action Models | affil: Physical Intelligence
+Kevin Black,Physical Intelligence,Y,6,OpenAlex affiliation; arXiv author,company paper,2025-12-05,Training-Time Action Conditioning for Efficient Real-Time Chunking | affil: Physical Intelligence
+Liyiming Ke,Physical Intelligence,,6,OpenAlex affiliation; arXiv author,company paper,2026-11-03,GSBR: Geometric Support Behavior Regularization for Online RL | affil: Physical Intelligence
+Adrian Li-Bell,Physical Intelligence,,5,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Haohuan Wang,Physical Intelligence,,5,OpenAlex affiliation; arXiv author,company paper,2026-03-04,"MEM: Multi-Scale Embodied Memory for Vision Language Action Models | affil: Physical Intelligence ,"
+Jost Tobias Springenberg,Physical Intelligence,,5,OpenAlex affiliation; arXiv author,company paper,2026-04-24,RL Token: Bootstrapping Online RL with Vision-Language-Action Models | affil: Physical Intelligence
+Lucy Xiaoyang Shi,Physical Intelligence,,5,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Anna Walling,Physical Intelligence,,4,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+James Tanner,Physical Intelligence,,4,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Kyle Stachowicz,Physical Intelligence,,4,OpenAlex affiliation; arXiv author,company paper,2026-03-04,"MEM: Multi-Scale Embodied Memory for Vision Language Action Models | affil: Physical Intelligence , ; UC Berkeley ,"
+Lachy Groom,Physical Intelligence,Y,4,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Adnan Esmail,Physical Intelligence,Y,3,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+James Darpinian,Physical Intelligence,,3,OpenAlex affiliation; arXiv author,company paper,2026-07-13,Emergence of Human to Robot Transfer in Vision-Language-Action Models | affil: Physical Intelligence
+Karan Dhabalia,Physical Intelligence,,3,OpenAlex affiliation; arXiv author,company paper,2026-03-04,"MEM: Multi-Scale Embodied Memory for Vision Language Action Models | affil: Physical Intelligence ,"
+Karol Hausman,Physical Intelligence,Y,3,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Lili Yu,Physical Intelligence,,3,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Manuel Y. Galliker,Physical Intelligence,,3,OpenAlex affiliation; arXiv author,company paper,2025-06-09,Real-Time Execution of Action Chunking Flow Policies (arXiv 2506.07339)
+Mohith Mothukuri,Physical Intelligence,,3,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Niccolo Fusai,Physical Intelligence,,3,arXiv author,company paper,2025-04-22,$π_{0.5}$: a Vision-Language-Action Model with Open-World Generalization (arXiv 2504.16054)
+Szymon Jakubczak,Physical Intelligence,,3,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Tim Jones,Physical Intelligence,,3,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Ury Zhilinsky,Physical Intelligence,,3,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Yao Lu,Physical Intelligence,,3,OpenAlex affiliation; arXiv author,company paper,2026-06-01,JetViT: Efficient High-Resolution Vision Transformer with Post-Training Attentio | affil: Physical Intelligence
+Adrian Li,Physical Intelligence,,2,OpenAlex affiliation,self-reported affiliation,2025-10-28,"Interactive Multi-Robot Flocking with Gesture Responsiveness and Musical Accompa | affil: Physical Intelligence, San Francisco, California, USA ; Physical Intelligence, U"
+Ali Amin,Physical Intelligence,,2,OpenAlex affiliation; arXiv author,company paper,2026-04-24,RL Token: Bootstrapping Online RL with Vision-Language-Action Models | affil: Physical Intelligence
+Devin LeBlanc,Physical Intelligence,,2,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Gashon Hussein,Physical Intelligence,,2,OpenAlex affiliation; arXiv author,company paper,2026-06-17,SC3-Eval: Evaluating Robot Foundation Models via Self-Consistent Video Generatio | affil: Physical Intelligence
+Homer Walke,Physical Intelligence,,2,arXiv author,company paper,2025-05-29,"Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Genera (arXiv 2505.23705)"
+Jianshu Hu,Physical Intelligence,,2,OpenAlex affiliation,self-reported affiliation,2026-10-13,"RESTA: Time-Scaling Augmentation for Data-Efficient Robot Imitation Learning | affil: Global College , Shanghai Jiao Tong University Shanghai , China ; Shanghai Insti"
+Laura Smith,Physical Intelligence,Y,2,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Marcel Torne,Physical Intelligence,,2,OpenAlex affiliation; arXiv author,company paper,2026-03-04,"MEM: Multi-Scale Embodied Memory for Vision Language Action Models | affil: Physical Intelligence , ; Stanford University ,"
+Noah Brown,Physical Intelligence,,2,arXiv author,company paper,2025-04-22,$π_{0.5}$: a Vision-Language-Action Model with Open-World Generalization (arXiv 2504.16054)
+Physical Intelligence,Physical Intelligence,,2,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Qinqin Xiao,Physical Intelligence,,2,OpenAlex affiliation,self-reported affiliation,2026-08-04,"AssemblyMate: an interactive context-aware AI-XR co-worker with multimodal spati | affil: Hong Kong Institute of Science & Innovation, CAS, Hong Kong, China ; ZRBot (HK) "
+Xudong Wang,Physical Intelligence,,2,OpenAlex affiliation,self-reported affiliation,2026-10-02,Native Action-Prior Learning from Videos for World Action Models | affil: Physical Intelligence
+Yunhao Fang,Physical Intelligence,,2,OpenAlex affiliation; arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+A. Esmail,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-04-24,RL Token: Bootstrapping Online RL with Vision-Language-Action Models | affil: Physical Intelligence
+Aaron Yi Ding,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2024-11-01,"ARASEC: Adaptive Resource Allocation and Model Training for Serverless Edge–Clou | affil: Cyber-Physical Intelligence Laboratory, Delft University of Technology, Delft, T"
+Ai Higuchi,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-07-02,"In Situ Evaluation of Wearable Robotic Lumbar Support for Caregivers: A Bayesian | affil: Human Physical Intelligence Inc., Kitakyusyu, Japan ; JTEKT Corporation, Aichi, "
+Alex Swerdlow,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Antonio J. Varela,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2025-01-17,"Patient empowerment: a critical evaluation and prescription for a foundational d | affil: Physical Intelligence, Fort Smith, AR, United States"
+Ashwin Balakrishna,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Ben Katz,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Blake Williams,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Catherine Glossop,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Chandra Kuchi,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Charles Xu,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-04-24,RL Token: Bootstrapping Online RL with Vision-Language-Action Models | affil: Physical Intelligence
+Charvi Sharma,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+D. Shah,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-07-13,PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies | affil: Physical Intelligence ; University of Washington
+Dibya Ghosh,Physical Intelligence,,1,arXiv author,company paper,2025-04-22,$π_{0.5}$: a Vision-Language-Action Model with Open-World Generalization (arXiv 2504.16054)
+Grace Connors,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Hiroshi Yoshida,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-05-11,"Adaptive Robotic Environmental Sensing via Deep Kernel Learning | affil: Cyber-Physical Intelligence Research Laboratories NEC Corporation,Kawasaki,Kanag"
+Hunter Hancock,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Ivan Goryachev,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Jared DiCarlo,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Jiaming Tang,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-03-04,"MEM: Multi-Scale Embodied Memory for Vision Language Action Models | affil: MIT ; Physical Intelligence ,"
+Ken Conley,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Kyle Vedder,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-03-04,"MEM: Multi-Scale Embodied Memory for Vision Language Action Models | affil: Physical Intelligence ,"
+Lu Shi,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-06-17,SC3-Eval: Evaluating Robot Foundation Models via Self-Consistent Video Generatio | affil: Physical Intelligence ; Stanford University
+Makoto Terao,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-10-03,"CaPCL: Caption-Preserved Continual Learning for Text-to-Image Retrieval | affil: Cyber Physical Intelligence Research Labs, NEC Corporation, Kawasaki, Kanagawa, "
+Marinda Lamb,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Mingtong Zhang,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-07-13,PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies | affil: Physical Intelligence ; University of Washington
+Naoya Sogi,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-10-03,"CaPCL: Caption-Preserved Continual Learning for Text-to-Image Retrieval | affil: Cyber Physical Intelligence Research Labs, NEC Corporation, Kawasaki, Kanagawa, "
+Oier Mees,Physical Intelligence,,1,arXiv author,mixed (PI + academia),2025-01-16,FAST: Efficient Action Tokenization for Vision-Language-Action Models (arXiv 2501.09747)
+Raichelle Aniceto,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Rowan Jen,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Ryosuke Matsuo,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-05-11,"Adaptive Robotic Environmental Sensing via Deep Kernel Learning | affil: Cyber-Physical Intelligence Research Laboratories NEC Corporation,Kawasaki,Kanag"
+Sangmoon Lee,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2025-09-30,"Resilient event-triggered quasi-synchronization control for CLSs with parameter  | affil: Physical Intelligence & Control Laboratory, School of Electronic and Electrical "
+Sarin Kittisares,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-05-11,"Adaptive Robotic Environmental Sensing via Deep Kernel Learning | affil: Cyber-Physical Intelligence Research Laboratories NEC Corporation,Kawasaki,Kanag"
+Shengwei Bian,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2025-10-19,"GPGS: Geometric Priors for 3D Gaussian Splatting in Structural Environments | affil: Huawei Cloud Computing Technologies Co.,Ltd.,Physical Intelligence Lab,Shenzhen,"
+Shilong Wang,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2025-10-19,"GPGS: Geometric Priors for 3D Gaussian Splatting in Structural Environments | affil: Huawei Cloud Computing Technologies Co.,Ltd.,Physical Intelligence Lab,Shenzhen,"
+Shinya Yasuda,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-05-11,"Adaptive Robotic Environmental Sensing via Deep Kernel Learning | affil: Cyber-Physical Intelligence Research Laboratories NEC Corporation,Kawasaki,Kanag"
+Shunbo Zhou,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2025-10-19,"GPGS: Geometric Priors for 3D Gaussian Splatting in Structural Environments | affil: Huawei Cloud Computing Technologies Co.,Ltd.,Physical Intelligence Lab,Shenzhen,"
+Simar Kareer,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-07-13,Emergence of Human to Robot Transfer in Vision-Language-Action Models | affil: Georgia Institute of Technology Fig  ; Physical Intelligence
+Sukwon Yoo,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+T M Sha,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-07-09,"A retrieval-augmented generation-based clinical decision support system for the  | affil: Human Cyber Physical Intelligence Integration Lab, Sun Yat-sen University, Guang"
+Takashi Shibata,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-10-03,"CaPCL: Caption-Preserved Continual Learning for Text-to-Image Retrieval | affil: Cyber Physical Intelligence Research Labs, NEC Corporation, Kawasaki, Kanagawa, "
+Tatsuyoshi Ogawa,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2026-01-13,"Similar Wires, Different Fires: Reconsidering the Link Between Resting-State Fun | affil: NEC Cyber-Physical Intelligence Laboratories, Kawasaki, Japan"
+Thomas Godden,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Vishnu Mano,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Wen Chen,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2025-10-19,"GPGS: Geometric Priors for 3D Gaussian Splatting in Structural Environments | affil: Huawei Cloud Computing Technologies Co.,Ltd.,Physical Intelligence Lab,Shenzhen,"
+Will Stoeckle,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Zhiyuan Zhou,Physical Intelligence,,1,arXiv author,company paper,2025-11-18,$π^{*}_{0.6}$: a VLA That Learns From Experience (arXiv 2511.14759)
+Zile Ouyang,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2025-10-19,"GPGS: Geometric Priors for 3D Gaussian Splatting in Structural Environments | affil: Huawei Cloud Computing Technologies Co.,Ltd.,Physical Intelligence Lab,Shenzhen,"
+Ziwei Xu,Physical Intelligence,,1,OpenAlex affiliation,self-reported affiliation,2025-10-19,"GPGS: Geometric Priors for 3D Gaussian Splatting in Structural Environments | affil: Huawei Cloud Computing Technologies Co.,Ltd.,Physical Intelligence Lab,Shenzhen,"
+Yi-Chen Lu,Ricursive,,2,OpenAlex affiliation,self-reported affiliation,2026-10-19,E-Layout: Layout-Stage Logic Restructuring via RL-Optimized Equality-Saturated G | affil: Ricursive Intelligence
+Carl Lundin,Ricursive,,1,OpenAlex affiliation,self-reported affiliation,2026-11-20,Mjolnir: Finding and Reproducing Vulnerabilities in Root-of-Trust Firmware and R | affil: Ricursive Intelligence
+Collin MacDonald,Ricursive,,1,OpenAlex affiliation,self-reported affiliation,2026-11-20,Mjolnir: Finding and Reproducing Vulnerabilities in Root-of-Trust Firmware and R | affil: Ricursive Intelligence
+Miguel Osorio,Ricursive,,1,OpenAlex affiliation,self-reported affiliation,2026-11-20,Mjolnir: Finding and Reproducing Vulnerabilities in Root-of-Trust Firmware and R | affil: Ricursive Intelligence
+Stephen Herwig,Ricursive,,1,OpenAlex affiliation,self-reported affiliation,2026-11-20,Mjolnir: Finding and Reproducing Vulnerabilities in Root-of-Trust Firmware and R | affil: Ricursive Intelligence
+Timothy Trippel,Ricursive,,1,OpenAlex affiliation,self-reported affiliation,2026-11-20,Mjolnir: Finding and Reproducing Vulnerabilities in Root-of-Trust Firmware and R | affil: Ricursive Intelligence
+Min Liu,Skild AI,,2,OpenAlex affiliation,self-reported affiliation,2025-01-01,Searching Efficient Semantic Segmentation Architectures via Dynamic Path Selecti | affil: Skild AI
+Shikhar Bahl,Skild AI,,2,OpenAlex affiliation,self-reported affiliation,2026-06-21,FlowDPG: Deterministic Policy Gradient on Flow Matching Policies for Real-World  | affil: Skild AI
+Deepak Pathak,Skild AI,Y,1,OpenAlex affiliation,self-reported affiliation,2026-04-20,ViPRA: Video Prediction for Robot Actions | affil: Carnegie Mellon University ; Skild AI
+Jun Takamatsu,Skild AI,,1,OpenAlex affiliation,self-reported affiliation,2026-09-14,"Real-World Reinforcement Learning with MPC Scaffolding for Dexterous Manipulatio | affil: Honda Research Institute USA , San Jose , CA , USA ; Skild AI , San Mateo , CA ,"
+Justin Wasserman,Skild AI,,1,OpenAlex affiliation,self-reported affiliation,2026-04-27,"HyReach: Vision-Guided Hybrid Manipulator Reaching in Cluttered Unseen Environme | affil: Skild AI, San Francisco, California, USA"
+Poorvi Hebbar,Skild AI,,1,OpenAlex affiliation,self-reported affiliation,2026-06-21,FlowDPG: Deterministic Policy Gradient on Flow Matching Policies for Real-World  | affil: Skild AI
+Roozbeh Mottaghi,Skild AI,,1,OpenAlex affiliation,self-reported affiliation,2026-11-09,Grasping the Future: Joint 3D Hand-Object Forecasting From Internet Videos | affil: Skild AI
+Samuel Pfrommer,Skild AI,,1,OpenAlex affiliation,self-reported affiliation,2025-01-01,Revising and Falsifying Sparse Autoencoder Feature Explanations | affil: Skild AI
+Sandeep Routray,Skild AI,,1,OpenAlex affiliation,self-reported affiliation,2026-04-20,ViPRA: Video Prediction for Robot Actions | affil: Carnegie Mellon University ; Skild AI
+Tarun Amarnath,Skild AI,,1,OpenAlex affiliation,self-reported affiliation,2026-06-21,FlowDPG: Deterministic Policy Gradient on Flow Matching Policies for Real-World  | affil: Skild AI
+Unnat Jain,Skild AI,,1,OpenAlex affiliation,self-reported affiliation,2026-04-20,"ViPRA: Video Prediction for Robot Actions | affil: Skild AI ; University of California , Irvine"
+Yifan Su,Skild AI,,1,OpenAlex affiliation,self-reported affiliation,2026-06-21,FlowDPG: Deterministic Policy Gradient on Flow Matching Policies for Real-World  | affil: Skild AI
+Z. Zhao,Skild AI,,1,OpenAlex affiliation,self-reported affiliation,2026-06-21,FlowDPG: Deterministic Policy Gradient on Flow Matching Policies for Real-World  | affil: Skild AI
+Andrew Beaulieu,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Chen Xu,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Haruki Nishimura,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Jean Mercat,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Jose Barreiros,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Kushal Arora,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Mark Zolotas,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Maya Angeles,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Mengchao Zhang,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Owen Pfannenstiehl,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Paarth Shah,Toyota Research Institute (some now Walden Robotics),,2,arXiv author,company paper,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+ TRI LBM Team,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Aditya Bhat,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Aimee Goncalves,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Alejandro Castro,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Alex Alspach,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Allison Henry,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Aykut Onol,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Basile Van Hoorick,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Benjamin Burchfiel,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Blake Wulfe,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Brendan Hathaway,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Calder Phillips-Grafflin,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Charles Richter,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Ching-Hsin Fang,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Christian Scherer,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,mixed,2026-06-01,Coherent Off-Policy Improvement of Large Behavior Models with Learned Rewards (arXiv 2606.02194)
+Christopher Rodriguez,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Dale McConachie,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Damrong Guoy,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Daniel Palenicek,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,mixed,2026-06-01,Coherent Off-Policy Improvement of Large Behavior Models with Learned Rewards (arXiv 2606.02194)
+David Tago,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Derick Seale,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Dian Chen,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Donovon Jackson,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Emma Dixon,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Eric Cousineau,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Eric Dusel,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Fanqi Lin,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,mixed,2026-02-01,A Systematic Study of Data Modalities and Strategies for Co-training Large Behav (arXiv 2602.01067)
+Gordon Richardson,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Grant Gould,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Hadas Kress-Gazit,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Hillel Hochsztein,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Hongkai Dai,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Ian McMahon,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Igor Vasiljevic,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Ingmar Posner,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,mixed,2026-06-01,Coherent Off-Policy Improvement of Large Behavior Models with Learned Rewards (arXiv 2606.02194)
+Jan Peters,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,mixed,2026-06-01,Coherent Off-Policy Improvement of Large Behavior Models with Learned Rewards (arXiv 2606.02194)
+Jeremy Nimmer,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Joe Watson,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,mixed,2026-06-01,Coherent Off-Policy Improvement of Large Behavior Models with Learned Rewards (arXiv 2606.02194)
+Joseph Masterjohn,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Katherine Liu,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Kerri Fetzer-Borelli,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Krishnan Srinivasan,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Kuan-Hui Lee,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Kunimatsu Hashimoto,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Kyle Hatch,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Leticia Priebe Mendes Rocha,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Mariah Smith-Jones,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Masha Itkina,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Matthew Ferreira,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Matthew Tran,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Michael Sherman,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Muhammad Zubair Irshad,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Naveen Kuppuswamy,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Patrick Miller,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Paul Mitiguy,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Pavel Tokmakov,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Phoebe Horgan,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Rares Ambrus,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Reko Ong,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Richard Denitto,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Richard Poyner,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Rick Cory,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Russ Tedrake,Toyota Research Institute (some now Walden Robotics),Y,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Sam Creasey,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Sean Curtis,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Sedrick Keh,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Sergey Zakharov,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Shun Iwase,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Siddharth Karamcheti,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Siyuan Feng,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Stacie Ford,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Swati Gupta,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Theo Gruner,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,mixed,2026-06-01,Coherent Off-Policy Improvement of Large Behavior Models with Learned Rewards (arXiv 2606.02194)
+Ting-Sheng Chu,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Tony Nguyen,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Vitor Campagnolo Guizilini,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Xuchen Han,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Yuki Noguchi,Toyota Research Institute (some now Walden Robotics),,1,arXiv author,company paper,2025-07-07,A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulat (arXiv 2507.05331)
+Rareş Ambruş,Walden Robotics,,1,OpenAlex affiliation,self-reported affiliation,2026-01-01,Neural Fields and 3D Gaussian Splatting in Robotics: A Survey | affil: Walden Robotics

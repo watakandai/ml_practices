@@ -11,10 +11,11 @@ Google experience is the baseline; it does not differentiate. The differentiator
 | # | Sub-question | File | Answer so far (one line) |
 |---|---|---|---|
 | 1 | Who counts as "frontier" for robotics/OR? | [01_companies.md](01_companies.md) | Insider vote: PI (28), Generalist (18), Sunday (9), Skild (6), Dyna (4) lead robotics talent; plus GDM Robotics, NVIDIA GEAR; OR at GDM/NVIDIA/Ricursive |
-| 2 | Who works there, and what does their path look like? | [02_people.md](02_people.md), [people.csv](people.csv) | 79 publicly visible researchers and founders, 13 attributes each (incl. X handle) |
+| 2 | Who works there, and what does their path look like? | [02_people.md](02_people.md), [people.csv](people.csv) | 585 people from paper records (people_pool.csv) + 79 curated with career attributes |
 | 3 | Why did they get hired? | [03_hiring_criteria.md](03_hiring_criteria.md) | Five entry paths; the open one for an industry engineer is "public artifact that the team already uses or cites" |
 | 4 | Which projects cleared the bar without big compute? | [04_low_compute_projects.md](04_low_compute_projects.md) | Hardware/data tricks, evaluation, sim + small models, and LLM-as-API search, not pretraining |
 | 5 | What do they say is unsolved? | [05_open_problems.md](05_open_problems.md) | Late-2026 shift: general models beat robot models in sim, so bet beneath or around them. Evaluation, data, contact, memory/continual learning, speed; in OR: scale and verification of LLM formulations |
+| 7 | How big are they, and what are they hiring for? | [07_headcount_and_hiring.md](07_headcount_and_hiring.md) | 100-800 people each; research <20% of openings; evaluation and data-quality roles now exist at PI, Sunday, Dyna |
 | 6 | So what should I work on? | [06_research_question_candidates.md](06_research_question_candidates.md) | Draft candidates only: to be chosen after reading 1-5 |
 
 ## Scope and method (read before trusting anything)

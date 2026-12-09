@@ -2,7 +2,11 @@
 
 **Conclusion: almost everyone in robotics at these labs came through one of ~6 academic labs (Berkeley, Stanford, CMU, MIT, Columbia/Stanford-Song, UPenn) or Google Brain robotics. The few outsiders got in through a public artifact the field adopted (LeRobot, modded-nanogpt, a laptop-scale paper).**
 
-Data: [people.csv](people.csv) (79 rows; rows added from frontierlist carry `V` for org/role only). Public, professional information only.
+Two files:
+- **[people_pool.csv](people_pool.csv)**: 585 people found in public paper records (arXiv author lists of 20 flagship lab papers, OpenAlex self-reported affiliations 2024-2026), with company, evidence, and last-seen date. Breadth, not depth. Rebuild or extend with `python tools/build_pool.py` (add papers or companies at the top of the script).
+- [people.csv](people.csv): the curated subset with career attributes.
+
+Curated data: [people.csv](people.csv) (79 rows; rows added from frontierlist carry `V` for org/role only). Public, professional information only.
 
 ## Attributes (columns) and why each one matters
 
