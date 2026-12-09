@@ -87,6 +87,31 @@
     </section>
   </div>
 
+  <section class="card" id="prehire-company-card">
+    <h2>Half the paper pool joined without leading a paper; small research-first labs are the exception</h2>
+    <p class="sub"><b data-draw="ph-led" data-source="prehire_stats" data-field="value" data-where="metric=led">—</b> of <b data-draw="ph-people" data-source="prehire_stats" data-field="value" data-where="metric=people">—</b> pool records (a few people are listed under two companies) led an on-topic paper (2016 or later) before they joined. "Led" = first or last author, or a team of three or fewer. Companies with 10+ pool people, sorted by share. People who never publish are not in the pool, so the real share without a led paper is higher.</p>
+    <div class="legend"><span><i data-swatch="0"></i>Led a paper before joining</span><span><i data-swatch="muted"></i>No led paper found</span></div>
+    <div class="chart dash-skeleton" data-draw="prehire-company" data-source="prehire_by_company" style="min-height:280px"></div>
+  </section>
+
+  <section class="card" id="prehire-theme-card">
+    <h2>Robot learning is the biggest way in, but navigation, OR and benchmarks open doors too</h2>
+    <p class="sub">Theme of each person's most-cited led paper before joining (OpenAlex topic). <b data-draw="ph-early" data-source="prehire_stats" data-field="value" data-where="metric=early">—</b> of these belong to early-career people (h-index 20 or less today): their projects show the scope a small team managed. Click a bar to list its projects below.</p>
+    <div class="legend"><span><i data-swatch="0"></i>Early-career (h-index ≤ 20)</span><span><i data-swatch="0" style="opacity:.4"></i>Senior</span></div>
+    <div class="chart dash-skeleton" data-draw="prehire-theme" data-source="prehire_by_theme" style="min-height:240px"></div>
+    <div class="row">
+      <select id="ph-theme" aria-label="Theme"><option value="">All themes</option><option>Robot learning (manipulation, RL, imitation)</option><option>Navigation, mapping &amp; planning</option><option>Algorithms, optimization &amp; OR</option><option>Locomotion &amp; control</option><option>Vision, 3D &amp; generative models</option><option>Language, multimodal &amp; agents</option><option>Science &amp; materials</option><option>Other</option></select>
+      <label><input type="checkbox" id="ph-early-only" checked> Early-career only</label>
+      <input class="tg-search" id="ph-search" type="search" placeholder="Filter by name, company, title, lever…" aria-label="Filter projects">
+    </div>
+    <div class="tablewrap">
+      <table data-source="prehire_people" data-row-key="name">
+        <thead><tr><th data-field="name">Name</th><th data-field="company">Company</th><th data-field="h_index">h-index</th><th data-field="title">Signature pre-hire paper</th><th data-field="year">Year</th><th data-field="citations">Cites</th><th data-field="cheap_lever">Cheap lever</th></tr></thead>
+        <tbody data-draw="prehire-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
   <section class="card" id="feeders-card">
     <h2>Each lab recruits from its founders' universities: Physical Intelligence from Berkeley, Skild from CMU, Field AI from Caltech</h2>
     <p class="sub">For each company's paper authors, how many also list each institution somewhere in their OpenAlex affiliation history (2024–2026 papers). Darker = larger share of that company's people.</p>
@@ -105,7 +130,7 @@
   </section>
 
   <details id="notes"><summary>How this was built</summary>
-    <p>Curated people: people.csv (79), with prior employers, PhD school and advisor from homepages, frontierlist and news, and LinkedIn headlines read from search-engine results. Organization names are merged (Google Brain, Google DeepMind, Google X and Google robotics count as one). Pool: people_pool.csv (601 authors of 20 flagship lab papers, plus OpenAlex self-reported affiliations). A prior employer means the person worked there at some point, not that they moved directly. In the pool network, a paper counts only if at least two pool people wrote it; a bridge person is one whose papers (or own pool record) span two companies, which usually means a move or a collaboration.</p>
+    <p>Curated people: people.csv (79), with prior employers, PhD school and advisor from homepages, frontierlist and news, and LinkedIn headlines read from search-engine results. Organization names are merged (Google Brain, Google DeepMind, Google X and Google robotics count as one). Pre-hire projects: for each pool person, OpenAlex works (top 100 by citations, retrieved 2026-12-09) they led, keeping on-topic papers from 2016 on that came before their join year (first dated company affiliation, else first company paper). OpenAlex sometimes merges different people with the same name, so a few signature papers belong to someone else. Pool: people_pool.csv (601 authors of 20 flagship lab papers, plus OpenAlex self-reported affiliations). A prior employer means the person worked there at some point, not that they moved directly. In the pool network, a paper counts only if at least two pool people wrote it; a bridge person is one whose papers (or own pool record) span two companies, which usually means a move or a collaboration.</p>
   </details>
 </div>
 
@@ -435,5 +460,93 @@ dash.draw('pool-network', {
     dot.on('pointermove', focus).on('pointerleave', reset); hub.on('pointermove', focus).on('pointerleave', reset);
     svg.call(d3.zoom().scaleExtent([0.5, 8]).on('zoom', (ev) => g.attr('transform', ev.transform)));
   },
+});
+</script>
+
+<script>
+dash.calc('prehire_stats', {
+  inputs: ['prehire_people'],
+  title: 'Pre-hire led papers: headline counts',
+  description: 'Pool people, how many led an on-topic paper (2016 or later) before joining, and how many of those are early-career (h-index 20 or less).',
+  fn: (rows) => [
+    {metric: 'people', value: rows.length},
+    {metric: 'led', value: rows.filter((r) => r.led_before === 'yes').length},
+    {metric: 'early', value: rows.filter((r) => r.led_before === 'yes' && +r.h_index <= 20).length},
+  ],
+});
+dash.calc('prehire_by_company', {
+  inputs: ['prehire_people'],
+  title: 'Led a paper before joining, per company',
+  description: 'For companies with 10 or more pool people: how many led an on-topic paper before joining, sorted by that share.',
+  fn: (rows) => d3.rollups(rows, (v) => ({people: v.length, led: v.filter((r) => r.led_before === 'yes').length}), (r) => r.company)
+    .map(([company, o]) => ({company, ...o, not_led: o.people - o.led, share: o.led / o.people})).filter((r) => r.people >= 10).sort((a, b) => b.share - a.share),
+});
+dash.calc('prehire_by_theme', {
+  inputs: ['prehire_people'],
+  title: 'Signature pre-hire papers by theme',
+  description: 'Theme of each person’s most-cited led paper before joining, split into early-career (h-index 20 or less) and senior.',
+  fn: (rows) => d3.rollups(rows.filter((r) => r.led_before === 'yes'), (v) => ({early: v.filter((r) => +r.h_index <= 20).length, total: v.length}), (r) => r.theme)
+    .map(([theme, o]) => ({theme, early: o.early, senior: o.total - o.early, total: o.total})).sort((a, b) => (a.theme === 'Other') - (b.theme === 'Other') || b.total - a.total),
+});
+['led', 'people', 'early'].forEach((k) => dash.draw('ph-' + k, (el) => {
+  const d = dash.data('prehire_stats'); const r = d.status === 'ok' && d.data.find((x) => x.metric === k);
+  el.textContent = r ? d3.format(',')(r.value) : '—';
+}));
+
+dash.draw('prehire-company', (el) => {
+  const d = dash.data('prehire_by_company');
+  if (!TG.status(el, d, 'the per-company counts')) return;
+  el.replaceChildren();
+  const rows = d.data, W = Math.max(280, el.clientWidth), bh = 26, H = rows.length * bh + 8;
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Share of pool people per company who led a paper before joining');
+  const ml = TG.measure(svg, rows.map((r) => r.company)) + 10, x = d3.scaleLinear([0, 1], [0, W - ml - 70]), t = TG.tip(el);
+  rows.forEach((r, i) => {
+    const y = i * bh + 4, tipf = (ev) => TG.showTip(el, t, ev, r.company, `${r.led} of ${r.people} led a paper before joining (${d3.format('.0%')(r.share)})`);
+    svg.append('text').attr('x', ml - 6).attr('y', y + bh / 2 - 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(r.company);
+    svg.append('rect').attr('x', ml).attr('y', y).attr('height', bh - 8).attr('width', x(r.share)).style('fill', dash.colors[0]).on('pointermove', tipf).on('pointerleave', () => { t.hidden = true; });
+    svg.append('rect').attr('x', ml + x(r.share)).attr('y', y).attr('height', bh - 8).attr('width', x(1 - r.share)).style('fill', 'var(--cds-chart-muted)').on('pointermove', tipf).on('pointerleave', () => { t.hidden = true; });
+    svg.append('text').attr('x', ml + x(1) + 6).attr('y', y + bh / 2 - 2).attr('dy', '0.32em').text(`${d3.format('.0%')(r.share)} (${r.led}/${r.people})`);
+  });
+  svg.append('line').attr('x1', ml + x(0.5)).attr('x2', ml + x(0.5)).attr('y1', 0).attr('y2', H).style('stroke', 'var(--color-fg)').style('stroke-dasharray', '3 3').style('opacity', 0.5);
+});
+
+(() => {
+  const redraw = () => { dash.draw('prehire-rows'); dash.draw('prehire-theme'); };
+  document.querySelectorAll('#ph-theme, #ph-early-only').forEach((i) => i.addEventListener('change', redraw));
+  document.querySelectorAll('#ph-search').forEach((i) => i.addEventListener('input', () => dash.draw('prehire-rows')));
+})();
+dash.draw('prehire-theme', (el) => {
+  const d = dash.data('prehire_by_theme');
+  if (!TG.status(el, d, 'the theme counts')) return;
+  el.replaceChildren();
+  const sel = document.getElementById('ph-theme'), cur = sel ? sel.value : '';
+  const rows = d.data, W = Math.max(280, el.clientWidth), bh = 26, H = rows.length * bh + 8;
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Signature pre-hire papers by theme');
+  const ml = TG.measure(svg, rows.map((r) => r.theme)) + 10, x = d3.scaleLinear([0, d3.max(rows, (r) => r.total)], [0, W - ml - 34]), t = TG.tip(el);
+  rows.forEach((r, i) => {
+    const y = i * bh + 4, g = svg.append('g').style('cursor', 'pointer').style('opacity', !cur || cur === r.theme ? 1 : 0.35)
+      .on('click', () => { if (sel) { sel.value = cur === r.theme ? '' : r.theme; } dash.draw('prehire-rows'); dash.draw('prehire-theme'); })
+      .on('pointermove', (ev) => TG.showTip(el, t, ev, r.theme, `${r.early} early-career · ${r.senior} senior`)).on('pointerleave', () => { t.hidden = true; });
+    g.append('text').attr('x', ml - 6).attr('y', y + bh / 2 - 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(r.theme);
+    g.append('rect').attr('x', ml).attr('y', y).attr('height', bh - 8).attr('width', x(r.early)).style('fill', dash.colors[0]);
+    g.append('rect').attr('x', ml + x(r.early)).attr('y', y).attr('height', bh - 8).attr('width', x(r.senior)).style('fill', dash.colors[0]).style('opacity', 0.4);
+    g.append('text').attr('x', ml + x(r.total) + 4).attr('y', y + bh / 2 - 2).attr('dy', '0.32em').text(r.total);
+  });
+});
+dash.draw('prehire-rows', (tb) => {
+  const d = dash.data('prehire_people');
+  tb.replaceChildren();
+  if (d.status !== 'ok') { const td = tb.insertRow().insertCell(); td.colSpan = 7; td.textContent = d.status === 'error' ? 'Could not load projects.' : 'Loading…'; return; }
+  const v = (id) => (document.getElementById(id) || {}), theme = v('ph-theme').value || '', early = v('ph-early-only').checked !== false, q = (v('ph-search').value || '').toLowerCase();
+  const cols = ['name', 'company', 'h_index', 'title', 'year', 'citations', 'cheap_lever'];
+  d.data.filter((r) => r.led_before === 'yes' && (!theme || r.theme === theme) && (!early || +r.h_index <= 20) && (!q || cols.some((c) => String(r[c]).toLowerCase().includes(q))))
+    .sort((a, b) => b.citations - a.citations).forEach((r) => {
+      const tr = tb.insertRow(); tr.setAttribute('data-key', encodeURIComponent(r.name));
+      cols.forEach((c, i) => {
+        const td = tr.insertCell(); if (!i) td.className = 'name';
+        if (c === 'title' && /^https:\/\//.test(r.url)) { const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.title; td.appendChild(a); }
+        else td.textContent = r[c] ?? '';
+      });
+    });
 });
 </script>

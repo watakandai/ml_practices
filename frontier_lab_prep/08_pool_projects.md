@@ -6,6 +6,8 @@
 2. **The bar is lower and more varied than the 79 suggest.** 164 of the signature projects belong to early-career people (h-index ≤ 20 today). Many are a single clean tool, dataset or benchmark, not a breakthrough.
 3. **Robot learning is the biggest door, but not the only one.** Navigation/mapping, Algorithms/OR (operations research), evaluation benchmarks and science benchmarks all led people in, and those doors fit a 2080 GPU.
 
+Interactive view: the [talent graph dashboard](https://claude.ai/artifact/FNRm4hPdDS2SM1tsQnh2KL) now has two pre-hire charts and a filterable project table (`tools/build_prehire_viz.py` → `viz/prehire_people.json`).
+
 Data: [`pool_projects.csv`](pool_projects.csv) (one row per person), [`pool_works.csv`](pool_works.csv) (5,628 led papers), [`pool_options.csv`](pool_options.csv) (each person's signature pre-hire paper, with theme and cheap lever). Scripts: `tools/pool_projects.py` → `tools/analyze_pool_projects.py`.
 
 ---
