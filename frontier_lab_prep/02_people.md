@@ -3,8 +3,39 @@
 **Conclusion: almost everyone in robotics at these labs came through one of ~6 academic labs (Berkeley, Stanford, CMU, MIT, Columbia/Stanford-Song, UPenn) or Google Brain robotics. The few outsiders got in through a public artifact the field adopted (LeRobot, modded-nanogpt, a laptop-scale paper).**
 
 Two files:
-- **[people_pool.csv](people_pool.csv)**: 585 people found in public paper records (arXiv author lists of 20 flagship lab papers, OpenAlex self-reported affiliations 2024-2026), with company, evidence, and last-seen date. Breadth, not depth. Rebuild or extend with `python tools/build_pool.py` (add papers or companies at the top of the script).
+- **[people_pool.csv](people_pool.csv)**: 601 people found in public paper records (arXiv author lists of 20 flagship lab papers, OpenAlex self-reported affiliations 2024-2026), with company, evidence, and last-seen date. Breadth, not depth. Rebuild or extend with `python tools/build_pool.py` (add papers or companies at the top of the script).
 - [people.csv](people.csv): the curated subset with career attributes.
+
+## Every claim is cited: when and from where
+
+The caveat "being an author on a 2025 paper doesn't mean they still work there" applies to every row, so each row says where its claim comes from and when.
+
+| File | "From where" columns | "When" columns |
+|---|---|---|
+| people_pool.csv | `evidence_url` (the paper), `evidence_affiliation_text` (the affiliation string as printed), `openalex_source`, `orcid_employment` | `evidence_date` (paper date), `evidence_retrieved_on`, `openalex_affiliation_years` (e.g. `Physical Intelligence 2024-2026`), `openalex_retrieved_on`, `months_since_evidence` |
+| people.csv | `claim_sources` (frontierlist page, Barber tweet, news article; or "background knowledge only: not yet cited, verify"), `career_update_source`, `links_source` | `(found YYYY-MM-DD)` inside each source, `links_retrieved_on`, `homepage_scanned_on` |
+
+`still_there_signal` in the pool sums this up: **likely** (379: the latest OpenAlex institution matches, or the person self-reported the company on a 2026 paper), **check** (108: OpenAlex shows a different latest institution), **unknown** (114: no second source).
+
+## Project-info links (personal website, GitHub, CV/resume)
+
+Columns `homepage`, `github`, `cv`, `scholar`, `linkedin`, `x`, `projects`. Sources: the person's ORCID record, a scan of their homepage's links, and web searches (recorded in [tools/curated_links.json](tools/curated_links.json) with the URL where each link was found). Lab homepages are not treated as personal: a lab's GitHub goes to `projects` marked "(lab/org GitHub)".
+
+| | people.csv (79) | people_pool.csv (601) |
+|---|---|---|
+| homepage | 33 | 41 |
+| GitHub | 16 | 1 |
+| CV / resume | 10 | 0 |
+| Google Scholar | 21 | – |
+| LinkedIn (link only, not scraped) | 18 | – |
+| X | 20 | – |
+| career update since the source paper | 28 | – |
+
+Career moves found this way (people.csv `org_now` updated, with source): Ted Xiao left GDM for Prometheus (2025-11); Danijar Hafner left GDM for a stealth startup (2026-09); Jianlan Luo is AgiBot Chief Scientist; Remi Cadene is CEO of UMA; Keller Jordan is on pretraining at OpenAI. Two rows are flagged **CONFLICT**: Theophile Gervet (homepage says Mistral, frontierlist says Genesis) and Joel Jang (homepage says NVIDIA GEAR, frontierlist says Dream Labs).
+
+Not used: OpenReview (needs login), DBLP (bot check), the GitHub user API (not allowed here), and LinkedIn scraping (against its terms). 12 curated rows still say "not yet cited".
+
+Rebuild: `python tools/build_pool.py` and then `python -I tools/enrich_pool.py` (API responses are cached in `tools/cache/`, which git ignores).
 
 Curated data: [people.csv](people.csv) (79 rows; rows added from frontierlist carry `V` for org/role only). Public, professional information only.
 

@@ -11,7 +11,7 @@ Google experience is the baseline; it does not differentiate. The differentiator
 | # | Sub-question | File | Answer so far (one line) |
 |---|---|---|---|
 | 1 | Who counts as "frontier" for robotics/OR? | [01_companies.md](01_companies.md) | Insider vote: PI (28), Generalist (18), Sunday (9), Skild (6), Dyna (4) lead robotics talent; plus GDM Robotics, NVIDIA GEAR; OR at GDM/NVIDIA/Ricursive |
-| 2 | Who works there, and what does their path look like? | [02_people.md](02_people.md), [people.csv](people.csv) | 585 people from paper records (people_pool.csv) + 79 curated with career attributes |
+| 2 | Who works there, and what does their path look like? | [02_people.md](02_people.md), [people.csv](people.csv) | 601 people from paper records (people_pool.csv) + 79 curated with career attributes; every row cites its source and date, and links homepage/GitHub/CV where found |
 | 3 | Why did they get hired? | [03_hiring_criteria.md](03_hiring_criteria.md) | Five entry paths; the open one for an industry engineer is "public artifact that the team already uses or cites" |
 | 4 | Which projects cleared the bar without big compute? | [04_low_compute_projects.md](04_low_compute_projects.md) | Hardware/data tricks, evaluation, sim + small models, and LLM-as-API search, not pretraining |
 | 5 | What do they say is unsolved? | [05_open_problems.md](05_open_problems.md) | Late-2026 shift: general models beat robot models in sim, so bet beneath or around them. Evaluation, data, contact, memory/continual learning, speed; in OR: scale and verification of LLM formulations |

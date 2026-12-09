@@ -1,0 +1,317 @@
+{
+ "Karl Pertsch": {
+  "homepage": "https://kpertsch.github.io",
+  "src": "https://kpertsch.github.io",
+  "update": "Member of technical staff at Physical Intelligence",
+  "update_src": "https://www.ri.cmu.edu/event/faculty-candidate-talk-karl-pertsch",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Danny Driess": {
+  "homepage": "https://dannydriess.github.io",
+  "src": "https://dannydriess.github.io",
+  "update": "Research Scientist at Physical Intelligence; previously Senior Research Scientist at Google DeepMind",
+  "update_src": "https://www.alphaxiv.org/@danny-driess",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Lucy Shi": {
+  "homepage": "https://lucys0.github.io",
+  "src": "https://lucys0.github.io",
+  "update": "Stanford CS PhD student (admitted 2024); Scholar lists Stanford + Physical Intelligence",
+  "update_src": "https://profiles.stanford.edu/xiaoyang-shi?tab=bio",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Brian Ichter": {
+  "homepage": "https://brianichter.com",
+  "src": "https://brianichter.com (seen via search-engine mirror; not opened directly)",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Sergey Levine": {
+  "homepage": "https://people.eecs.berkeley.edu/~svlevine/",
+  "src": "https://people.eecs.berkeley.edu/~svlevine/",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Chelsea Finn": {
+  "homepage": "https://ai.stanford.edu/~cbfinn/",
+  "cv": "https://robotics.stanford.edu/~cbfinn/_files/cv.pdf",
+  "src": "https://ai.stanford.edu/~cbfinn/",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Pete Florence": {
+  "homepage": "https://www.peteflorence.com",
+  "src": "https://www.peteflorence.com (seen via search-engine mirror)",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Andy Zeng": {
+  "homepage": "https://andyzeng.github.io",
+  "src": "https://netatlas.net/domain/andyzeng.github.io (cached copy only; page still says Google DeepMind)",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Deepak Pathak": {
+  "homepage": "https://www.cs.cmu.edu/~dpathak/",
+  "cv": "https://www.cs.cmu.edu/~dpathak/CV_Pathak.pdf",
+  "src": "https://www.cs.cmu.edu/~dpathak/",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Tony Zhao": {
+  "homepage": "https://tonyzhaozh.github.io",
+  "github": "https://github.com/tonyzhaozh",
+  "src": "https://tonyzhaozh.github.io",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Cheng Chi": {
+  "projects": "https://umi-gripper.github.io ; https://diffusion-policy.cs.columbia.edu/",
+  "src": "https://www.alphaxiv.org/@cheng-chi",
+  "update": "Co-founder and CTO, Sunday Robotics",
+  "update_src": "https://www.alphaxiv.org/@cheng-chi",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Zipeng Fu": {
+  "homepage": "https://zipengfu.github.io",
+  "github": "https://github.com/MarkFzp",
+  "cv": "https://zipengfu.github.io/data/ZipengFu_CV.pdf",
+  "src": "https://zipengfu.github.io",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Jim (Linxi) Fan": {
+  "homepage": "https://jimfan.me",
+  "src": "https://research.nvidia.com/person/linxi-jim-fan",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Yuke Zhu": {
+  "homepage": "https://rpl.cs.utexas.edu/people",
+  "src": "https://cs.utexas.edu/people/faculty-researchers/yuke-zhu",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Ted Xiao": {
+  "homepage": "https://tedxiao.me",
+  "src": "https://tedxiao.me (seen via mirror)",
+  "update": "Left Google DeepMind (Staff Research Scientist 2017-10 to 2025-11); founding member of technical staff at Prometheus",
+  "update_src": "https://www.alphaxiv.org/@ted-xiao ; https://c.m.163.com/news/a/KSL0275D0511AQHO.html",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Corey Lynch": {
+  "update": "Director of AI at Figure; previously 7 years Senior Research Scientist at Google Brain",
+  "update_src": "https://www.alphaxiv.org/@corey-lynch",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Eric Jang": {
+  "homepage": "https://evjang.com",
+  "src": "https://evjang.com/feed",
+  "update": "Latest blog post \"Smooth Exponentials for Robotics\" (2026-09-10)",
+  "update_src": "https://evjang.com/feed",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Shuran Song": {
+  "homepage": "https://shurans.github.io/",
+  "src": "https://shurans.github.io/",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)",
+  "org_github": [
+   "columbia-ai-robotics"
+  ]
+ },
+ "Chengshu Li": {
+  "homepage": "https://www.chengshuli.me/",
+  "src": "https://huggingface.co/chengshu (website field)",
+  "update": "Member of Technical Staff at OpenAI; PhD Stanford",
+  "update_src": "https://www.alphaxiv.org/@chengshu-li",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Russ Tedrake": {
+  "homepage": "https://locomotion.csail.mit.edu/russt.html",
+  "src": "https://locomotion.csail.mit.edu/russt.html",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Remi Cadene": {
+  "homepage": "https://huggingface.co/cadene",
+  "src": "https://huggingface.co/cadene",
+  "update": "Co-founder and CEO of UMA (Paris robotics company); previously Principal Research Scientist at Hugging Face",
+  "update_src": "https://www.alphaxiv.org/@remi-cadene",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Keller Jordan": {
+  "homepage": "https://kellerjordan.github.io",
+  "github": "https://github.com/KellerJordan",
+  "src": "https://kellerjordan.github.io",
+  "update": "X bio: \"Pretraining @OpenAI\"",
+  "update_src": "https://digg.com/rankings/kellerjordan0",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Danijar Hafner": {
+  "homepage": "https://danijar.com/",
+  "src": "https://danijar.com/",
+  "update": "Former Google DeepMind (World Models team lead); new startup in stealth (MIT Technology Review, 2026-09-08)",
+  "update_src": "https://www.technologyreview.com/2026/09/08/1142088/danijar-hafner-developing-plan-ahead-agents/",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Jianlan Luo": {
+  "homepage": "https://people.eecs.berkeley.edu/~jianlanluo/",
+  "src": "https://people.eecs.berkeley.edu/~jianlanluo/ (Berkeley-era page, likely outdated)",
+  "update": "Chief Scientist at AgiBot; Associate Professor at Shanghai Innovation Institute",
+  "update_src": "https://www.alphaxiv.org/@jianlan-luo ; https://finch.agibot.com/news/tr35-luo-jianlan-embodied-ai-real-world",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Suraj Nair": {
+  "homepage": "https://suraj-nair-1.github.io",
+  "cv": "https://suraj-nair-1.github.io/data/cv082023.pdf",
+  "src": "https://suraj-nair-1.github.io",
+  "update": "Works at Physical Intelligence (homepage)",
+  "update_src": "https://suraj-nair-1.github.io",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Madeleine Udell": {
+  "homepage": "https://web.stanford.edu/~udell/",
+  "cv": "https://web.stanford.edu/~udell/doc/udell_cv.pdf",
+  "src": "https://web.stanford.edu/~udell/",
+  "update": "Tenured at Stanford (2026-07, per homepage news)",
+  "update_src": "https://web.stanford.edu/~udell/",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Azalia Mirhoseini": {
+  "homepage": "https://scalingintelligence.stanford.edu/",
+  "src": "https://www.cs.stanford.edu/people/azalia-mirhoseini",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Anna Goldie": {
+  "update": "Founder and CEO, Ricursive Intelligence",
+  "update_src": "https://www.alphaxiv.org/@anna-goldie",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Zhou Xian": {
+  "projects": "https://genesis-embodied-ai.github.io/",
+  "src": "https://www.alphaxiv.org/@zhou-xian",
+  "update": "Founder and CEO of Genesis AI; CMU PhD (2024, advisor Katerina Fragkiadaki)",
+  "update_src": "https://eu.36kr.com/en/p/3362635533879305",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Pieter Abbeel": {
+  "homepage": "https://people.eecs.berkeley.edu/~pabbeel/",
+  "src": "https://www2.eecs.berkeley.edu/Faculty/Homepages/abbeel.html",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Abhinav Gupta": {
+  "update": "Co-founder and President, Skild AI; Professor, CMU Robotics Institute",
+  "update_src": "https://siliconvalleyinvestclub.com/companies/skild-ai/team/abhinav-gupta/ ; https://sequoiacap.com/article/partnering-with-skild",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Adam Zsolt Wagner": {
+  "homepage": "https://zawagner22.github.io",
+  "src": "https://zawagner22.github.io",
+  "update": "Research scientist at Google DeepMind (AI for mathematical reasoning); formerly assistant professor at WPI",
+  "update_src": "https://zawagner22.github.io",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Matej Balog": {
+  "update": "Senior Staff Research Scientist, Google DeepMind; leads the algorithm discovery team",
+  "update_src": "https://www.alphaxiv.org/@matej-balog ; https://www.technologyreview.com/2025/05/14/1116438/",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Theophile Gervet": {
+  "homepage": "https://theophilegervet.github.io/",
+  "src": "https://theophilegervet.github.io/",
+  "update": "CONFLICT: homepage says research scientist at Mistral AI; frontierlist (2026-09) lists him as Genesis co-founder",
+  "update_src": "https://theophilegervet.github.io/ ; https://frontierlist.com/robotics-talent-density",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Tsun-Hsuan Wang": {
+  "homepage": "https://zswang666.github.io",
+  "cv": "https://zswang666.github.io/files/CV.pdf",
+  "src": "https://zswang666.github.io",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Joel Jang": {
+  "homepage": "https://joeljang.github.io",
+  "src": "https://joeljang.github.io",
+  "update": "CONFLICT: homepage says Senior Research Scientist at NVIDIA GEAR (world model lead, GR00T); frontierlist lists him as Dream Labs founder. Essay: \"World Models and the Data Problem in Robotics\" (2026-02-06)",
+  "update_src": "https://joeljang.github.io/world-models-for-robotics ; https://frontierlist.com/robotics-talent-density",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Elvis Nava": {
+  "linkedin": "https://ch.linkedin.com/in/elvisnava",
+  "src": "https://ch.linkedin.com/in/elvisnava (search result)",
+  "update": "CTO and co-founder, mimic (ETH Zurich spin-out, 2024)",
+  "update_src": "https://eweek.com/news/mimic-robotics-m1-robotic-hand-industrial-automation-switzerland-emea/",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Liam Fedus": {
+  "update": "Co-founder Periodic Labs (2025-05); previously VP Research, Post-Training, OpenAI",
+  "update_src": "https://www.alphaxiv.org/@liam-fedus ; https://techcrunch.com/2025/10/20/top-openai-google-brain-researchers-set-off-a-300m-vc-frenzy-for-their-startup-periodic-labs",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Ben Burchfiel": {
+  "homepage": "https://tri.global/about-us/dr-ben-burchfiel",
+  "src": "https://tri.global/about-us/dr-ben-burchfiel",
+  "update": "TRI profile: senior manager, Large Behavior Models division (Walden link not confirmed by search)",
+  "update_src": "https://tri.global/about-us/dr-ben-burchfiel",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Raia Hadsell": {
+  "homepage": "https://www.raiahadsell.com/",
+  "src": "https://llmpeople2.pages.dev/people/raia-hadsell-995 (third-party; unverified)",
+  "update": "VP of Research, Google DeepMind (2026 event pages)",
+  "update_src": "https://event.technologyreview.com/emtech-future-2026/speaker/2451338/raia-hadsell",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Fei Xia": {
+  "homepage": "https://fxia22.github.io",
+  "cv": "https://fxia22.github.io/assets/pdf/cv_Fei_Xia.pdf",
+  "src": "https://fxia22.github.io",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Quan Vuong": {
+  "update": "Co-founder, Physical Intelligence; no personal homepage found",
+  "update_src": "https://cs.cornell.edu/node/13388",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Kevin Black": {
+  "update": "no personal homepage found by web search",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ },
+ "Karol Hausman": {
+  "update": "no personal homepage found by web search",
+  "found_on": "2026-12-09",
+  "found_via": "web search (results read, page not always opened)"
+ }
+}
