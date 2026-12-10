@@ -14,6 +14,7 @@ def search(kind, q, **kw):
         r = subprocess.run(args, capture_output=True, text=True)
         if r.returncode == 0: d = json.loads(r.stdout); json.dump(d, open(f, 'w')); time.sleep(2.1); return d
         print('ERR', q, r.stderr.strip()[:160], flush=True)
+        if re.search(r'HTTP 5\d\d', r.stderr): time.sleep(5 * (t + 1)); continue  # transient server error
         if 'rate limit' not in r.stderr.lower() and '403' not in r.stderr and '429' not in r.stderr: break  # bad query: do not retry
         time.sleep(30 * (t + 1))  # rate limit
     return {'items': []}
