@@ -106,7 +106,7 @@
     </div>
     <div class="tablewrap">
       <table data-source="prehire_people" data-row-key="name">
-        <thead><tr><th data-field="name">Name</th><th data-field="company">Company</th><th data-field="h_index">h-index</th><th data-field="title">Signature pre-hire paper</th><th data-field="year">Year</th><th data-field="citations">Cites</th><th data-field="cheap_lever">Cheap lever</th></tr></thead>
+        <thead><tr><th data-field="name">Name</th><th data-field="company">Company</th><th data-field="h_index">h-index</th><th data-field="title">Signature pre-hire paper</th><th data-field="year">Year</th><th data-field="citations">Cites</th><th data-field="cheap_lever">Cheap lever</th><th data-field="gh_stars">GitHub (top repo ★)</th></tr></thead>
         <tbody data-draw="prehire-rows"></tbody>
       </table>
     </div>
@@ -536,7 +536,7 @@ dash.draw('prehire-theme', (el) => {
 dash.draw('prehire-rows', (tb) => {
   const d = dash.data('prehire_people');
   tb.replaceChildren();
-  if (d.status !== 'ok') { const td = tb.insertRow().insertCell(); td.colSpan = 7; td.textContent = d.status === 'error' ? 'Could not load projects.' : 'Loading…'; return; }
+  if (d.status !== 'ok') { const td = tb.insertRow().insertCell(); td.colSpan = 8; td.textContent = d.status === 'error' ? 'Could not load projects.' : 'Loading…'; return; }
   const v = (id) => (document.getElementById(id) || {}), theme = v('ph-theme').value || '', early = v('ph-early-only').checked !== false, q = (v('ph-search').value || '').toLowerCase();
   const cols = ['name', 'company', 'h_index', 'title', 'year', 'citations', 'cheap_lever'];
   d.data.filter((r) => r.led_before === 'yes' && (!theme || r.theme === theme) && (!early || +r.h_index <= 20) && (!q || cols.some((c) => String(r[c]).toLowerCase().includes(q))))
@@ -547,6 +547,12 @@ dash.draw('prehire-rows', (tb) => {
         if (c === 'title' && /^https:\/\//.test(r.url)) { const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.title; td.appendChild(a); }
         else td.textContent = r[c] ?? '';
       });
+      const td = tr.insertCell();
+      if (/^https:\/\/github\.com\//.test(r.github || '')) {
+        const a = document.createElement('a'); a.href = r.github; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.github.split('/').pop(); td.appendChild(a);
+        td.append(` ${(+r.gh_stars).toLocaleString()}★`);
+        if (r.gh_match === 'likely') { const s = document.createElement('span'); s.style.color = 'var(--color-fg-muted)'; s.textContent = ' (likely)'; s.title = 'Only GitHub account with this full name; not confirmed against their papers'; td.appendChild(s); }
+      } else td.textContent = '—';
     });
 });
 </script>
