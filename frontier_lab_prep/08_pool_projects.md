@@ -108,7 +108,7 @@ We searched GitHub (search API, December 2026) for each person by full name, the
 - Code-heavy, small companies have the most GitHub presence: Periodic Labs (58%, median 125★), Field AI (55%) and Skild AI (53%). Toyota Research Institute has the least (36%).
 - Starred repositories from early-career hires (h-index ≤ 15) are mostly the paper's own code release, for example `anagabandi/nn_dynamics`, `ankile` (residual RL for assembly) and `basilevh` (Generative Camera Dolly). The pattern to copy is "paper + clean, runnable code", not a standalone tool.
 
-**Caveats.** "Likely" matches can be wrong, and OpenAlex sometimes merges two people with the same name, so a person can show a paper that isn't theirs (for example a civil-engineering paper next to a robotics account). The search API returned repeated server errors for about 20 accounts; those show as having no repositories.
+**Caveats.** "Likely" matches can be wrong, and OpenAlex sometimes merges two people with the same name, so a person can show a paper that isn't theirs (for example a civil-engineering paper next to a robotics account). GitHub's search API kept returning server errors (HTTP 502) for 118 accounts. 28 of them are accounts we matched, and those show no repositories. The rest are other accounts that share a name, so a few "ambiguous" people may really be matchable.
 
 ## 8.6 Caveats
 
