@@ -9,15 +9,16 @@ STOP = set('learning robot robots robotic robotics using with from via towards t
 def search(kind, q, **kw):
     f = os.path.join(C, re.sub(r'[^A-Za-z0-9]+', '_', f'{kind}_{q}')[:150] + '.json')
     if os.path.exists(f): return json.load(open(f))
-    args = ['gh', 'api', '-X', 'GET', f'search/{kind}', '-f', f'q={q}'] + sum([['-f', f'{k}={v}'] for k, v in kw.items()], [])
-    for t in range(4):
-        r = subprocess.run(args, capture_output=True, text=True)
-        if r.returncode == 0: d = json.loads(r.stdout); json.dump(d, open(f, 'w')); time.sleep(2.1); return d
-        print('ERR', q, r.stderr.strip()[:160], flush=True)
-        if re.search(r'HTTP 5\d\d', r.stderr): time.sleep(5 * (t + 1)); continue  # transient server error
-        if 'rate limit' not in r.stderr.lower() and '403' not in r.stderr and '429' not in r.stderr: break  # bad query: do not retry
-        time.sleep(30 * (t + 1))  # rate limit
-    return {'items': []}
+    for attempt in [kw, {'per_page': 10}]:  # second try: a lighter query (no star sort) for accounts the search keeps timing out on
+        args = ['gh', 'api', '-X', 'GET', f'search/{kind}', '-f', f'q={q}'] + sum([['-f', f'{k}={v}'] for k, v in attempt.items()], [])
+        for t in range(2):
+            r = subprocess.run(args, capture_output=True, text=True)
+            if r.returncode == 0: d = json.loads(r.stdout); json.dump(d, open(f, 'w')); time.sleep(2.1); return d
+            print('ERR', q, r.stderr.strip()[:160], flush=True)
+            if re.search(r'HTTP 5\d\d', r.stderr): time.sleep(5); continue  # server error
+            if 'rate limit' in r.stderr.lower() or '403' in r.stderr or '429' in r.stderr: time.sleep(60); continue
+            break  # bad query: do not retry
+    d = {'items': [], 'error': 'search failed (GitHub server error)'}; json.dump(d, open(f, 'w')); return d  # record so reruns skip it
 
 def norm(s): return re.sub(r'[^a-z0-9]', '', (s or '').lower())
 
