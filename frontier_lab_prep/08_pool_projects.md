@@ -87,7 +87,30 @@ These add to candidates A–G in [06](06_research_question_candidates.md). Each 
 
 **My ranking for you (robotics + OR):** I (closest to candidate B and to the OR teams) → J (cheap, the evaluation path, roles now open at PI/Dyna) → H (shows engineering strength, which is how half the pool got in).
 
-## 8.5 Caveats
+## 8.5 GitHub: code goes with first-author papers; it is not a separate way in
+
+We searched GitHub (search API, December 2026) for each person by full name, then checked their repositories against their own paper titles. Data: [pool_github.csv](pool_github.csv), script: [tools/github_lookup.py](tools/github_lookup.py).
+
+**What we could find.** 231 of 540 people (43%) have a GitHub account we can tie to them:
+- 88 are confirmed: a repository matches their own paper (83) or their homepage links the account (5).
+- 143 are likely: theirs is the only account with that full name.
+- 210 are left blank because several accounts share the name. So the true rate is higher than 43%.
+
+**What it shows.**
+
+| Pool people | Have GitHub | Median stars, top repository | Have a 100★+ repository |
+|---|---|---|---|
+| Led a paper before joining (279) | 54% | 21.5 | 42 |
+| Did not lead one (261) | 31% | 0 | 4 |
+
+- People who led a paper are also the ones with code people use. Only 4 people without a led paper got in with a 100★+ repository. So a popular repository helps on top of a first-author paper; it rarely replaces one.
+- A 100★+ repository is rare: 46 of 540 people (8.5%). Passing about 100 stars already puts you in the top tenth of this pool.
+- Code-heavy, small companies have the most GitHub presence: Periodic Labs (58%, median 125★), Field AI (55%) and Skild AI (53%). Toyota Research Institute has the least (36%).
+- Starred repositories from early-career hires (h-index ≤ 15) are mostly the paper's own code release, for example `anagabandi/nn_dynamics`, `ankile` (residual RL for assembly) and `basilevh` (Generative Camera Dolly). The pattern to copy is "paper + clean, runnable code", not a standalone tool.
+
+**Caveats.** "Likely" matches can be wrong, and OpenAlex sometimes merges two people with the same name, so a person can show a paper that isn't theirs (for example a civil-engineering paper next to a robotics account). The search API returned repeated server errors for about 20 accounts; those show as having no repositories.
+
+## 8.6 Caveats
 
 - **Wrong-person papers.** OpenAlex sometimes merges different people with the same name into one author ID. Examples: concrete-engineering and sludge papers credited to Google DeepMind Robotics staff. I kept only papers from 2016 on and grouped by OpenAlex topic. Some noise remains (e.g. the Science theme is mostly noise; Social GAN is filed under robot learning).
 - **Join years are approximate.** When OpenAlex has no dated affiliation, the join year is the year of the person's first company paper, which is an upper bound. So "before joining" can include a few papers written just after joining.

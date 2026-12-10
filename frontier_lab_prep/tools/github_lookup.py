@@ -50,7 +50,7 @@ for name, pr in list(pool.items())[:int(os.environ.get('N', 10**6))]:
         repos = search('repositories', f'user:{lg} fork:false', sort='stars', per_page=30)['items']
         hit = [r for r in repos if any(t in norm(r['name']) or (len(norm(r['name'])) >= 6 and norm(r['name']) in t) for t in words)
                or any(re.search(rf'\b{re.escape(h)}\b', norm_words(r.get('description'))) for h in heads & words)]
-        status = 'confirmed (homepage link)' if known else 'confirmed (repo matches own paper)' if hit else 'candidate (name match only)'
+        status = 'confirmed (homepage link)' if known else 'confirmed (repo matches own paper)' if hit else 'likely (only account with that name)'
         cand = {'login': lg, 'status': status, 'repos': repos, 'hit': hit}
         if best is None or (hit and not best['hit']): best = cand
     if not best: continue
