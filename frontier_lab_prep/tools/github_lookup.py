@@ -13,7 +13,9 @@ def search(kind, q, **kw):
     for t in range(4):
         r = subprocess.run(args, capture_output=True, text=True)
         if r.returncode == 0: d = json.loads(r.stdout); json.dump(d, open(f, 'w')); time.sleep(2.1); return d
-        time.sleep(30 * (t + 1))  # secondary rate limit
+        print('ERR', q, r.stderr.strip()[:160], flush=True)
+        if 'rate limit' not in r.stderr.lower() and '403' not in r.stderr and '429' not in r.stderr: break  # bad query: do not retry
+        time.sleep(30 * (t + 1))  # rate limit
     return {'items': []}
 
 def norm(s): return re.sub(r'[^a-z0-9]', '', (s or '').lower())
@@ -38,7 +40,8 @@ rows = []
 for name, pr in list(pool.items())[:int(os.environ.get('N', 10**6))]:
     known = (pr.get('github') or cur.get(name) or '').rstrip('/')
     logins = [known.split('/')[-1]] if 'github.com/' in known else []
-    if not logins: logins = [u['login'] for u in search('users', f'fullname:"{name}" type:user')['items'][:3]]
+    if not logins: logins = [u['login'] for u in search('users', 'fullname:"%s" type:user' % (' '.join(reversed(name.split(', '))) if ', ' in name else name).replace('"', ''))['items'][:3]]
+    print(len(rows), name, flush=True)
     words, heads = tokens(works.get(name, [])); best = None
     words = {x for x in words | heads if df[x] <= 3}  # only words few people in the pool use: distinctive for this person
     for lg in logins:
