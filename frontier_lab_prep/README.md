@@ -18,6 +18,7 @@ Google experience is the baseline; it does not differentiate. The differentiator
 | 7 | How big are they, and what are they hiring for? | [07_headcount_and_hiring.md](07_headcount_and_hiring.md) | 100-800 people each; research <20% of openings; evaluation and data-quality roles now exist at PI, Sunday, Dyna |
 | 8 | What did the wider pool (~540 people) do before being hired? | [08_pool_projects.md](08_pool_projects.md) | Half joined with no led paper; early-career entries were often one dataset, benchmark or clean tool; 6 new options H-M |
 | 9 | Who should I follow on X (Twitter)? | [09_follow_on_x.md](09_follow_on_x.md) | 30 big names ranked by h-index plus 8 builders; every handle sourced from a homepage or the X profile |
+| 10 | 100 more to follow, all in industry? | [10_follow_industry.md](10_follow_industry.md) | 60 researchers by h-index + 40 founders/builders; every handle checked; professors excluded |
 | 6 | So what should I work on? | [06_research_question_candidates.md](06_research_question_candidates.md) | Draft candidates only: to be chosen after reading 1-5 |
 
 ## Scope and method (read before trusting anything)
